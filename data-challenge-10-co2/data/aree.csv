@@ -1,0 +1,1670 @@
+country,year,co2,cumulative_co2
+Africa,1884,0.022,0.022
+Africa,1885,0.037,0.059
+Africa,1886,0.048,0.106
+Africa,1887,0.048,0.154
+Africa,1888,0.081,0.234
+Africa,1889,0.132,0.366
+Africa,1890,0.297,0.663
+Africa,1891,0.297,0.96
+Africa,1892,0.48,1.44
+Africa,1893,1.799,3.239
+Africa,1894,2.433,5.672
+Africa,1895,3.338,9.01
+Africa,1896,4.258,13.267
+Africa,1897,4.778,18.045
+Africa,1898,6.049,24.094
+Africa,1899,5.518,29.612
+Africa,1900,2.33,31.943
+Africa,1901,3.91,35.853
+Africa,1902,5.827,41.68
+Africa,1903,7.898,49.578
+Africa,1904,8.915,58.492
+Africa,1905,10.266,68.758
+Africa,1906,11.722,80.48
+Africa,1907,12.939,93.419
+Africa,1908,13.414,106.833
+Africa,1909,15.398,122.231
+Africa,1910,17.427,139.658
+Africa,1911,16.878,156.535
+Africa,1912,17.962,174.497
+Africa,1913,19.614,194.112
+Africa,1914,19.551,213.663
+Africa,1915,19.606,233.269
+Africa,1916,23.255,256.524
+Africa,1917,25.344,281.868
+Africa,1918,24.725,306.593
+Africa,1919,25.443,332.036
+Africa,1920,28.075,360.111
+Africa,1921,28.001,388.112
+Africa,1922,23.985,412.097
+Africa,1923,29.074,441.171
+Africa,1924,30.671,471.842
+Africa,1925,32.23,504.071
+Africa,1926,34.502,538.573
+Africa,1927,33.947,572.52
+Africa,1928,34.77,607.29
+Africa,1929,35.803,643.094
+Africa,1930,33.685,676.778
+Africa,1931,29.449,706.227
+Africa,1932,26.621,732.848
+Africa,1933,28.489,761.337
+Africa,1934,32.54,793.877
+Africa,1935,35.903,829.78
+Africa,1936,39.019,868.799
+Africa,1937,41.848,910.647
+Africa,1938,44.065,954.712
+Africa,1939,46.926,1001.639
+Africa,1940,49.739,1051.377
+Africa,1941,54.106,1105.483
+Africa,1942,58.883,1164.366
+Africa,1943,60.112,1224.478
+Africa,1944,66.629,1291.107
+Africa,1945,67.525,1358.632
+Africa,1946,68.158,1426.79
+Africa,1947,67.934,1494.724
+Africa,1948,71.732,1566.455
+Africa,1949,77.318,1643.773
+Africa,1950,93.342,1737.115
+Africa,1951,99.558,1836.673
+Africa,1952,108.49,1945.163
+Africa,1953,110.018,2055.181
+Africa,1954,115.49,2170.671
+Africa,1955,127.354,2298.025
+Africa,1956,133.029,2431.054
+Africa,1957,139.324,2570.378
+Africa,1958,146.249,2716.626
+Africa,1959,145.844,2862.47
+Africa,1960,154.024,3016.494
+Africa,1961,158.89,3175.384
+Africa,1962,163.093,3338.477
+Africa,1963,172.761,3511.237
+Africa,1964,189.517,3700.754
+Africa,1965,209.34,3910.094
+Africa,1966,216.297,4126.391
+Africa,1967,232.497,4358.888
+Africa,1968,252.877,4611.765
+Africa,1969,272.745,4884.51
+Africa,1970,296.206,5180.717
+Africa,1971,324.352,5505.068
+Africa,1972,345.092,5850.161
+Africa,1973,370.909,6221.07
+Africa,1974,380.871,6601.941
+Africa,1975,378.837,6980.779
+Africa,1976,415.004,7395.783
+Africa,1977,427.814,7823.597
+Africa,1978,457.397,8280.994
+Africa,1979,493.199,8774.193
+Africa,1980,528.808,9303.001
+Africa,1981,541.484,9844.485
+Africa,1982,561.263,10405.749
+Africa,1983,584.254,10990.002
+Africa,1984,639.023,11629.024
+Africa,1985,655.4,12284.425
+Africa,1986,679.277,12963.702
+Africa,1987,678.053,13641.755
+Africa,1988,714.679,14356.434
+Africa,1989,686.997,15043.431
+Africa,1990,660.986,15704.417
+Africa,1991,690.879,16395.295
+Africa,1992,669.492,17064.787
+Africa,1993,710.878,17775.666
+Africa,1994,794.759,18570.424
+Africa,1995,849.107,19419.531
+Africa,1996,877.767,20297.299
+Africa,1997,898.593,21195.891
+Africa,1998,917.686,22113.576
+Africa,1999,904.237,23017.814
+Africa,2000,935.461,23953.275
+Africa,2001,925.845,24879.121
+Africa,2002,906.448,25785.566
+Africa,2003,997.731,26783.299
+Africa,2004,1052.993,27836.291
+Africa,2005,1065.517,28901.809
+Africa,2006,1094.917,29996.725
+Africa,2007,1124.768,31121.494
+Africa,2008,1177.425,32298.918
+Africa,2009,1172.343,33471.262
+Africa,2010,1230.5,34701.758
+Africa,2011,1278.693,35980.453
+Africa,2012,1279.474,37259.926
+Africa,2013,1293.023,38552.949
+Africa,2014,1375.006,39927.957
+Africa,2015,1345.639,41273.594
+Africa,2016,1387.585,42661.18
+Africa,2017,1391.105,44052.285
+Africa,2018,1408.846,45461.133
+Africa,2019,1476.422,46937.555
+Africa,2020,1377.414,48314.965
+Africa,2021,1490.92,49805.887
+Africa,2022,1436.805,51242.691
+Africa,2023,1465.47,52708.164
+Africa,2024,1519.719,54227.883
+Africa,2025,1558.322,55786.203
+Asia (excl. China and India),1850,0.015,0.024
+Asia (excl. China and India),1851,0,0.024
+Asia (excl. China and India),1852,0,0.024
+Asia (excl. China and India),1853,0,0.024
+Asia (excl. China and India),1854,0,0.024
+Asia (excl. China and India),1855,0.044,0.069
+Asia (excl. China and India),1856,0,0.069
+Asia (excl. China and India),1857,0,0.069
+Asia (excl. China and India),1858,0.062,0.131
+Asia (excl. China and India),1859,0.066,0.197
+Asia (excl. China and India),1860,0.088,0.285
+Asia (excl. China and India),1861,0.111,0.396
+Asia (excl. China and India),1862,0.1,0.496
+Asia (excl. China and India),1863,0.105,0.601
+Asia (excl. China and India),1864,0.118,0.719
+Asia (excl. China and India),1865,0.263,0.982
+Asia (excl. China and India),1866,0.565,1.546
+Asia (excl. China and India),1867,0.635,2.182
+Asia (excl. China and India),1868,0.526,2.708
+Asia (excl. China and India),1869,0.747,3.455
+Asia (excl. China and India),1870,0.676,4.131
+Asia (excl. China and India),1871,0.899,5.029
+Asia (excl. China and India),1872,0.971,6.001
+Asia (excl. China and India),1873,0.929,6.929
+Asia (excl. China and India),1874,1.632,8.562
+Asia (excl. China and India),1875,2.7,11.262
+Asia (excl. China and India),1876,2.806,14.068
+Asia (excl. China and India),1877,2.888,16.956
+Asia (excl. China and India),1878,3.688,20.645
+Asia (excl. China and India),1879,3.984,24.629
+Asia (excl. China and India),1880,4.299,28.928
+Asia (excl. China and India),1881,4.505,33.434
+Asia (excl. China and India),1882,4.677,38.11
+Asia (excl. China and India),1883,5.16,43.27
+Asia (excl. China and India),1884,5.455,48.725
+Asia (excl. China and India),1885,6.072,54.797
+Asia (excl. China and India),1886,6.335,61.132
+Asia (excl. China and India),1887,7.464,68.596
+Asia (excl. China and India),1888,8.301,76.897
+Asia (excl. China and India),1889,9.753,86.65
+Asia (excl. China and India),1890,10.647,97.297
+Asia (excl. China and India),1891,12.422,109.719
+Asia (excl. China and India),1892,13.018,122.737
+Asia (excl. China and India),1893,14.86,137.597
+Asia (excl. China and India),1894,17.121,154.718
+Asia (excl. China and India),1895,19.258,173.975
+Asia (excl. China and India),1896,20.41,194.385
+Asia (excl. China and India),1897,22.22,216.605
+Asia (excl. China and India),1898,27.348,243.953
+Asia (excl. China and India),1899,28.575,272.528
+Asia (excl. China and India),1900,32.051,304.579
+Asia (excl. China and India),1901,37.161,341.74
+Asia (excl. China and India),1902,37.868,379.608
+Asia (excl. China and India),1903,40.238,419.846
+Asia (excl. China and India),1904,45.321,465.167
+Asia (excl. China and India),1905,46.05,511.217
+Asia (excl. China and India),1906,50.707,561.924
+Asia (excl. China and India),1907,55.502,617.426
+Asia (excl. China and India),1908,58.313,675.739
+Asia (excl. China and India),1909,60.976,736.715
+Asia (excl. China and India),1910,62.454,799.169
+Asia (excl. China and India),1911,68.56,867.729
+Asia (excl. China and India),1912,74.48,942.209
+Asia (excl. China and India),1913,81.892,1024.101
+Asia (excl. China and India),1914,84.699,1108.801
+Asia (excl. China and India),1915,78.384,1187.185
+Asia (excl. China and India),1916,86.582,1273.766
+Asia (excl. China and India),1917,95.327,1369.094
+Asia (excl. China and India),1918,93.21,1462.304
+Asia (excl. China and India),1919,103.074,1565.378
+Asia (excl. China and India),1920,100.889,1666.267
+Asia (excl. China and India),1921,96.231,1762.498
+Asia (excl. China and India),1922,105.246,1867.745
+Asia (excl. China and India),1923,115.795,1983.54
+Asia (excl. China and India),1924,124.885,2108.424
+Asia (excl. China and India),1925,130.637,2239.061
+Asia (excl. China and India),1926,136.79,2375.851
+Asia (excl. China and India),1927,150.87,2526.721
+Asia (excl. China and India),1928,160.613,2687.334
+Asia (excl. China and India),1929,168.257,2855.591
+Asia (excl. China and India),1930,165.873,3021.464
+Asia (excl. China and India),1931,157.747,3179.211
+Asia (excl. China and India),1932,162.143,3341.354
+Asia (excl. China and India),1933,183.204,3524.558
+Asia (excl. China and India),1934,207.421,3731.979
+Asia (excl. China and India),1935,222.967,3954.946
+Asia (excl. China and India),1936,247.582,4202.527
+Asia (excl. China and India),1937,269.312,4471.84
+Asia (excl. China and India),1938,282.841,4754.68
+Asia (excl. China and India),1939,295.409,5050.089
+Asia (excl. China and India),1940,329.434,5379.523
+Asia (excl. China and India),1941,310.654,5690.177
+Asia (excl. China and India),1942,266.19,5956.367
+Asia (excl. China and India),1943,284.386,6240.752
+Asia (excl. China and India),1944,289.755,6530.508
+Asia (excl. China and India),1945,219.231,6749.738
+Asia (excl. China and India),1946,227.169,6976.908
+Asia (excl. China and India),1947,285.226,7262.134
+Asia (excl. China and India),1948,292.206,7554.34
+Asia (excl. China and India),1949,263.672,7818.013
+Asia (excl. China and India),1950,257.63,8075.643
+Asia (excl. China and India),1951,286.242,8361.885
+Asia (excl. China and India),1952,306.25,8668.135
+Asia (excl. China and India),1953,334.256,9002.391
+Asia (excl. China and India),1954,353.872,9356.263
+Asia (excl. China and India),1955,399.993,9756.256
+Asia (excl. China and India),1956,446.316,10202.571
+Asia (excl. China and India),1957,489.477,10692.049
+Asia (excl. China and India),1958,510.231,11202.279
+Asia (excl. China and India),1959,544.455,11746.735
+Asia (excl. China and India),1960,618.362,12365.097
+Asia (excl. China and India),1961,690.25,13055.347
+Asia (excl. China and India),1962,741.941,13797.288
+Asia (excl. China and India),1963,814.391,14611.678
+Asia (excl. China and India),1964,901.386,15513.064
+Asia (excl. China and India),1965,992.707,16505.771
+Asia (excl. China and India),1966,1087.556,17593.328
+Asia (excl. China and India),1967,1207.036,18800.363
+Asia (excl. China and India),1968,1348.812,20149.174
+Asia (excl. China and India),1969,1514.993,21664.168
+Asia (excl. China and India),1970,1714.834,23379.004
+Asia (excl. China and India),1971,1854.607,25233.609
+Asia (excl. China and India),1972,1961.299,27194.908
+Asia (excl. China and India),1973,2161.566,29356.475
+Asia (excl. China and India),1974,2188.69,31545.164
+Asia (excl. China and India),1975,2166.414,33711.578
+Asia (excl. China and India),1976,2339.037,36050.617
+Asia (excl. China and India),1977,2455.416,38506.031
+Asia (excl. China and India),1978,2486.093,40992.125
+Asia (excl. China and India),1979,2609.052,43601.176
+Asia (excl. China and India),1980,2600.617,46201.793
+Asia (excl. China and India),1981,2566.29,48768.082
+Asia (excl. China and India),1982,2576.385,51344.469
+Asia (excl. China and India),1983,2647.002,53991.469
+Asia (excl. China and India),1984,2763.378,56754.848
+Asia (excl. China and India),1985,2864.807,59619.656
+Asia (excl. China and India),1986,2959.118,62578.773
+Asia (excl. China and India),1987,3021.341,65600.117
+Asia (excl. China and India),1988,3274.874,68874.984
+Asia (excl. China and India),1989,3399.129,72274.117
+Asia (excl. China and India),1990,3526.415,75800.531
+Asia (excl. China and India),1991,4132.453,79932.984
+Asia (excl. China and India),1992,3813.927,83746.914
+Asia (excl. China and India),1993,3938.173,87685.086
+Asia (excl. China and India),1994,4073.281,91758.359
+Asia (excl. China and India),1995,4139.251,95897.617
+Asia (excl. China and India),1996,4267.425,100165.039
+Asia (excl. China and India),1997,4346.907,104511.945
+Asia (excl. China and India),1998,4235.093,108747.039
+Asia (excl. China and India),1999,4445.78,113192.82
+Asia (excl. China and India),2000,4687.102,117879.922
+Asia (excl. China and India),2001,4777.928,122657.852
+Asia (excl. China and India),2002,4890.918,127548.766
+Asia (excl. China and India),2003,5122.3,132671.062
+Asia (excl. China and India),2004,5337.413,138008.484
+Asia (excl. China and India),2005,5470.276,143478.766
+Asia (excl. China and India),2006,5538.147,149016.906
+Asia (excl. China and India),2007,5719.928,154736.844
+Asia (excl. China and India),2008,5814.521,160551.359
+Asia (excl. China and India),2009,5809.647,166361
+Asia (excl. China and India),2010,6158.659,172519.672
+Asia (excl. China and India),2011,6423.254,178942.922
+Asia (excl. China and India),2012,6621.594,185564.516
+Asia (excl. China and India),2013,6647.463,192211.969
+Asia (excl. China and India),2014,6790.894,199002.859
+Asia (excl. China and India),2015,6961.41,205964.281
+Asia (excl. China and India),2016,7072.422,213036.688
+Asia (excl. China and India),2017,7339.988,220376.688
+Asia (excl. China and India),2018,7447.558,227824.234
+Asia (excl. China and India),2019,7579.794,235404.031
+Asia (excl. China and India),2020,7314.332,242718.375
+Asia (excl. China and India),2021,7544.144,250262.516
+Asia (excl. China and India),2022,7632.191,257894.703
+Asia (excl. China and India),2023,7685.42,265580.125
+Asia (excl. China and India),2024,7838.033,273418.156
+Asia (excl. China and India),2025,7951.529,281369.719
+China,1907,19.894,19.894
+China,1908,22.736,42.63
+China,1909,24.252,66.881
+China,1910,25.009,91.891
+China,1911,24.631,116.521
+China,1912,17.029,133.55
+China,1913,24.252,157.802
+China,1914,26.718,184.52
+China,1915,25.421,209.941
+China,1916,30.131,240.072
+China,1917,32.023,272.095
+China,1918,34.748,306.843
+China,1919,37.997,344.84
+China,1920,40.278,385.119
+China,1921,38.763,423.882
+China,1922,39.972,463.853
+China,1923,46.518,510.371
+China,1924,48.846,559.217
+China,1925,45.955,605.172
+China,1926,43.66,648.832
+China,1927,45.809,694.64
+China,1928,47.591,742.232
+China,1929,48.282,790.514
+China,1930,49.558,840.072
+China,1931,51.905,891.977
+China,1932,50.269,942.246
+China,1933,54.111,996.357
+China,1934,62.383,1058.74
+China,1935,72.646,1131.386
+China,1936,75.477,1206.863
+China,1937,70.969,1277.832
+China,1938,61.366,1339.197
+China,1939,74.427,1413.624
+China,1940,90.791,1504.415
+China,1941,113.979,1618.393
+China,1942,127.613,1746.006
+China,1943,108.995,1855.001
+China,1944,103.004,1958.005
+China,1945,55.892,2013.897
+China,1946,36.107,2050.004
+China,1947,41.836,2091.84
+China,1948,38.4,2130.24
+China,1949,62.081,2192.321
+China,1950,78.795,2271.116
+China,1951,102.053,2373.169
+China,1952,127.911,2501.081
+China,1953,133.655,2634.735
+China,1954,160.654,2795.389
+China,1955,190.155,2985.544
+China,1956,215.278,3200.822
+China,1957,255.177,3455.999
+China,1958,523.785,3979.784
+China,1959,718.866,4698.649
+China,1960,797.25,5495.899
+China,1961,569.121,6065.021
+China,1962,458.145,6523.166
+China,1963,455.204,6978.37
+China,1964,458.757,7437.126
+China,1965,497.916,7935.042
+China,1966,546.437,8481.479
+China,1967,457.342,8938.821
+China,1968,492.205,9431.026
+China,1969,603.147,10034.174
+China,1970,801.526,10835.699
+China,1971,901.043,11736.743
+China,1972,959.227,12695.97
+China,1973,997.467,13693.437
+China,1974,1015.643,14709.079
+China,1975,1169.263,15878.343
+China,1976,1210.082,17088.426
+China,1977,1323.201,18411.627
+China,1978,1473.336,19884.961
+China,1979,1506.478,21391.439
+China,1980,1475.718,22867.158
+China,1981,1458.839,24325.998
+China,1982,1588.703,25914.701
+China,1983,1675.804,27590.504
+China,1984,1825.746,29416.252
+China,1985,1977.836,31394.086
+China,1986,2082.813,33476.902
+China,1987,2234.759,35711.66
+China,1988,2401.104,38112.766
+China,1989,2440.499,40553.262
+China,1990,2488.302,43041.562
+China,1991,2624.119,45665.68
+China,1992,2736.215,48401.898
+China,1993,2919.553,51321.449
+China,1994,3101.516,54422.965
+China,1995,3360.281,57783.246
+China,1996,3511.16,61294.406
+China,1997,3526.731,64821.137
+China,1998,3370.692,68191.828
+China,1999,3563.502,71755.336
+China,2000,3658.905,75414.234
+China,2001,3739.207,79153.445
+China,2002,4119.252,83272.695
+China,2003,4858.958,88131.648
+China,2004,5243.091,93374.742
+China,2005,5914.04,99288.781
+China,2006,6522.649,105811.438
+China,2007,7015.722,112827.156
+China,2008,7534.874,120362.023
+China,2009,7930.966,128292.992
+China,2010,8686.878,136979.875
+China,2011,9601.6,146581.469
+China,2012,9848.734,156430.203
+China,2013,10019.536,166449.734
+China,2014,10050.2,176499.953
+China,2015,9941.315,186441.25
+China,2016,9836.63,196277.891
+China,2017,10096.861,206374.75
+China,2018,10436.858,216811.594
+China,2019,10674.799,227486.406
+China,2020,10872.561,238358.969
+China,2021,11304.717,249663.688
+China,2022,11695.013,261358.703
+China,2023,12303.093,273661.781
+China,2024,12401.106,286062.906
+China,2025,12417.493,298480.406
+Europe (excl. EU-27),1850,122.585,3713.737
+Europe (excl. EU-27),1851,116.561,3830.299
+Europe (excl. EU-27),1852,116.148,3946.447
+Europe (excl. EU-27),1853,115.523,4061.969
+Europe (excl. EU-27),1854,139.247,4201.216
+Europe (excl. EU-27),1855,130.717,4331.933
+Europe (excl. EU-27),1856,140.385,4472.318
+Europe (excl. EU-27),1857,137.877,4610.195
+Europe (excl. EU-27),1858,135.656,4745.852
+Europe (excl. EU-27),1859,150.667,4896.519
+Europe (excl. EU-27),1860,169.16,5065.679
+Europe (excl. EU-27),1861,176.628,5242.307
+Europe (excl. EU-27),1862,170.966,5413.272
+Europe (excl. EU-27),1863,181.743,5595.016
+Europe (excl. EU-27),1864,195.732,5790.747
+Europe (excl. EU-27),1865,207.393,5998.141
+Europe (excl. EU-27),1866,215.266,6213.407
+Europe (excl. EU-27),1867,221.337,6434.743
+Europe (excl. EU-27),1868,216.843,6651.586
+Europe (excl. EU-27),1869,228.015,6879.601
+Europe (excl. EU-27),1870,233.291,7112.893
+Europe (excl. EU-27),1871,248.172,7361.064
+Europe (excl. EU-27),1872,261.451,7622.515
+Europe (excl. EU-27),1873,270.809,7893.324
+Europe (excl. EU-27),1874,264.335,8157.659
+Europe (excl. EU-27),1875,279.734,8437.393
+Europe (excl. EU-27),1876,280.795,8718.188
+Europe (excl. EU-27),1877,286.065,9004.252
+Europe (excl. EU-27),1878,283.257,9287.509
+Europe (excl. EU-27),1879,285.331,9572.84
+Europe (excl. EU-27),1880,311.887,9884.728
+Europe (excl. EU-27),1881,327.643,10212.37
+Europe (excl. EU-27),1882,331.247,10543.617
+Europe (excl. EU-27),1883,346.121,10889.737
+Europe (excl. EU-27),1884,337.805,11227.543
+Europe (excl. EU-27),1885,335.677,11563.22
+Europe (excl. EU-27),1886,333.219,11896.438
+Europe (excl. EU-27),1887,342.329,12238.767
+Europe (excl. EU-27),1888,356.138,12594.906
+Europe (excl. EU-27),1889,370.005,12964.911
+Europe (excl. EU-27),1890,380.934,13345.845
+Europe (excl. EU-27),1891,391.689,13737.534
+Europe (excl. EU-27),1892,385.758,14123.292
+Europe (excl. EU-27),1893,353.017,14476.309
+Europe (excl. EU-27),1894,400.773,14877.082
+Europe (excl. EU-27),1895,410.317,15287.399
+Europe (excl. EU-27),1896,421.981,15709.38
+Europe (excl. EU-27),1897,438.362,16147.741
+Europe (excl. EU-27),1898,445.114,16592.855
+Europe (excl. EU-27),1899,481.698,17074.553
+Europe (excl. EU-27),1900,494.939,17569.492
+Europe (excl. EU-27),1901,486.848,18056.34
+Europe (excl. EU-27),1902,501.032,18557.373
+Europe (excl. EU-27),1903,503.62,19060.992
+Europe (excl. EU-27),1904,512.751,19573.744
+Europe (excl. EU-27),1905,511.551,20085.293
+Europe (excl. EU-27),1906,536.77,20622.064
+Europe (excl. EU-27),1907,567.173,21189.236
+Europe (excl. EU-27),1908,557.049,21746.285
+Europe (excl. EU-27),1909,565.662,22311.945
+Europe (excl. EU-27),1910,567.676,22879.623
+Europe (excl. EU-27),1911,583.284,23462.906
+Europe (excl. EU-27),1912,569.968,24032.875
+Europe (excl. EU-27),1913,623.187,24656.061
+Europe (excl. EU-27),1914,594.56,25250.621
+Europe (excl. EU-27),1915,594.203,25844.824
+Europe (excl. EU-27),1916,616.33,26461.152
+Europe (excl. EU-27),1917,596.192,27057.346
+Europe (excl. EU-27),1918,511.622,27568.967
+Europe (excl. EU-27),1919,497.975,28066.943
+Europe (excl. EU-27),1920,523.777,28590.721
+Europe (excl. EU-27),1921,373.195,28963.916
+Europe (excl. EU-27),1922,492.802,29456.717
+Europe (excl. EU-27),1923,525.503,29982.221
+Europe (excl. EU-27),1924,555.858,30538.078
+Europe (excl. EU-27),1925,528.9,31066.979
+Europe (excl. EU-27),1926,347.468,31414.445
+Europe (excl. EU-27),1927,588.012,32002.457
+Europe (excl. EU-27),1928,568.588,32571.045
+Europe (excl. EU-27),1929,602.272,33173.32
+Europe (excl. EU-27),1930,617.89,33791.207
+Europe (excl. EU-27),1931,613.46,34404.668
+Europe (excl. EU-27),1932,617.722,35022.391
+Europe (excl. EU-27),1933,636.261,35658.648
+Europe (excl. EU-27),1934,711.617,36370.27
+Europe (excl. EU-27),1935,749.765,37120.031
+Europe (excl. EU-27),1936,816.103,37936.137
+Europe (excl. EU-27),1937,841.302,38777.438
+Europe (excl. EU-27),1938,838.176,39615.613
+Europe (excl. EU-27),1939,852.126,40467.738
+Europe (excl. EU-27),1940,937.292,41405.035
+Europe (excl. EU-27),1941,872.777,42277.809
+Europe (excl. EU-27),1942,700.752,42978.562
+Europe (excl. EU-27),1943,707.63,43686.191
+Europe (excl. EU-27),1944,796.333,44482.523
+Europe (excl. EU-27),1945,776.94,45259.465
+Europe (excl. EU-27),1946,838.433,46097.895
+Europe (excl. EU-27),1947,941.912,47039.809
+Europe (excl. EU-27),1948,989.704,48029.512
+Europe (excl. EU-27),1949,1055.281,49084.793
+Europe (excl. EU-27),1950,1097.717,50182.512
+Europe (excl. EU-27),1951,1191.609,51374.121
+Europe (excl. EU-27),1952,1217.372,52591.492
+Europe (excl. EU-27),1953,1265.863,53857.355
+Europe (excl. EU-27),1954,1347.827,55205.184
+Europe (excl. EU-27),1955,1477.865,56683.043
+Europe (excl. EU-27),1956,1564.255,58247.305
+Europe (excl. EU-27),1957,1650.395,59897.695
+Europe (excl. EU-27),1958,1702.149,61599.848
+Europe (excl. EU-27),1959,1751.474,63351.32
+Europe (excl. EU-27),1960,1841.581,65192.902
+Europe (excl. EU-27),1961,1887.863,67080.766
+Europe (excl. EU-27),1962,1959.133,69039.898
+Europe (excl. EU-27),1963,2072.977,71112.875
+Europe (excl. EU-27),1964,2170.691,73283.57
+Europe (excl. EU-27),1965,2278.715,75562.281
+Europe (excl. EU-27),1966,2366.866,77929.141
+Europe (excl. EU-27),1967,2417.444,80346.586
+Europe (excl. EU-27),1968,2491.299,82837.891
+Europe (excl. EU-27),1969,2590.478,85428.359
+Europe (excl. EU-27),1970,2725.575,88153.938
+Europe (excl. EU-27),1971,2857.228,91011.172
+Europe (excl. EU-27),1972,2951.816,93962.984
+Europe (excl. EU-27),1973,3069.829,97032.812
+Europe (excl. EU-27),1974,3106.037,100138.852
+Europe (excl. EU-27),1975,3209.95,103348.797
+Europe (excl. EU-27),1976,3309.42,106658.219
+Europe (excl. EU-27),1977,3401,110059.219
+Europe (excl. EU-27),1978,3494.131,113553.352
+Europe (excl. EU-27),1979,3561.435,117114.789
+Europe (excl. EU-27),1980,3596.788,120711.578
+Europe (excl. EU-27),1981,3532.73,124244.305
+Europe (excl. EU-27),1982,3565.91,127810.219
+Europe (excl. EU-27),1983,3617.193,131427.406
+Europe (excl. EU-27),1984,3628.697,135056.109
+Europe (excl. EU-27),1985,3897.36,138953.453
+Europe (excl. EU-27),1986,3925.654,142879.109
+Europe (excl. EU-27),1987,3990.429,146869.547
+Europe (excl. EU-27),1988,4076.213,150945.766
+Europe (excl. EU-27),1989,4004.855,154950.609
+Europe (excl. EU-27),1990,4183.305,159133.922
+Europe (excl. EU-27),1991,3946.353,163080.281
+Europe (excl. EU-27),1992,3420.809,166501.094
+Europe (excl. EU-27),1993,3205.203,169706.297
+Europe (excl. EU-27),1994,2862.268,172568.562
+Europe (excl. EU-27),1995,2792.676,175361.234
+Europe (excl. EU-27),1996,2756.282,178117.516
+Europe (excl. EU-27),1997,2616.44,180733.953
+Europe (excl. EU-27),1998,2599.359,183333.312
+Europe (excl. EU-27),1999,2571.185,185904.5
+Europe (excl. EU-27),2000,2559.59,188464.094
+Europe (excl. EU-27),2001,2629.293,191093.375
+Europe (excl. EU-27),2002,2595.408,193688.781
+Europe (excl. EU-27),2003,2658.23,196347.016
+Europe (excl. EU-27),2004,2678.717,199025.734
+Europe (excl. EU-27),2005,2695.879,201721.609
+Europe (excl. EU-27),2006,2779.716,204501.328
+Europe (excl. EU-27),2007,2774.308,207275.641
+Europe (excl. EU-27),2008,2784.361,210060
+Europe (excl. EU-27),2009,2565.485,212625.484
+Europe (excl. EU-27),2010,2694.552,215320.031
+Europe (excl. EU-27),2011,2719.765,218039.797
+Europe (excl. EU-27),2012,2742.354,220782.156
+Europe (excl. EU-27),2013,2666.162,223448.312
+Europe (excl. EU-27),2014,2572.698,226021.016
+Europe (excl. EU-27),2015,2521.778,228542.797
+Europe (excl. EU-27),2016,2506.736,231049.531
+Europe (excl. EU-27),2017,2516.723,233566.25
+Europe (excl. EU-27),2018,2565.712,236131.953
+Europe (excl. EU-27),2019,2533.792,238665.766
+Europe (excl. EU-27),2020,2400.495,241066.25
+Europe (excl. EU-27),2021,2466.177,243532.438
+Europe (excl. EU-27),2022,2359.378,245891.812
+Europe (excl. EU-27),2023,2403.423,248295.234
+Europe (excl. EU-27),2024,2458.095,250753.312
+Europe (excl. EU-27),2025,2438.979,253192.312
+European Union (27),1850,54.19,864.346
+European Union (27),1851,57.298,921.644
+European Union (27),1852,64.285,985.929
+European Union (27),1853,71.181,1057.109
+European Union (27),1854,82.319,1139.428
+European Union (27),1855,90.821,1230.25
+European Union (27),1856,96.396,1326.646
+European Union (27),1857,100.452,1427.098
+European Union (27),1858,105.866,1532.964
+European Union (27),1859,103.998,1636.962
+European Union (27),1860,112.653,1749.615
+European Union (27),1861,123.852,1873.467
+European Union (27),1862,134.076,2007.543
+European Union (27),1863,139.488,2147.031
+European Union (27),1864,150.897,2297.928
+European Union (27),1865,163.822,2461.75
+European Union (27),1866,168.328,2630.079
+European Union (27),1867,180.489,2810.568
+European Union (27),1868,189.353,2999.921
+European Union (27),1869,197.347,3197.268
+European Union (27),1870,198.125,3395.393
+European Union (27),1871,211.579,3606.971
+European Union (27),1872,235.091,3842.062
+European Union (27),1873,251.698,4093.76
+European Union (27),1874,220.22,4313.979
+European Union (27),1875,254.914,4568.893
+European Union (27),1876,266.343,4835.236
+European Union (27),1877,260.141,5095.377
+European Union (27),1878,268.766,5364.144
+European Union (27),1879,284.515,5648.66
+European Union (27),1880,329.121,5977.78
+European Union (27),1881,330.422,6308.202
+European Union (27),1882,349.271,6657.473
+European Union (27),1883,372.989,7030.462
+European Union (27),1884,376.707,7407.168
+European Union (27),1885,381.377,7788.545
+European Union (27),1886,383.242,8171.788
+European Union (27),1887,401.498,8573.286
+European Union (27),1888,432.034,9005.32
+European Union (27),1889,455.327,9460.646
+European Union (27),1890,482.534,9943.181
+European Union (27),1891,502.252,10445.432
+European Union (27),1892,494.629,10940.061
+European Union (27),1893,502.941,11443.001
+European Union (27),1894,528.319,11971.319
+European Union (27),1895,544.938,12516.259
+European Union (27),1896,577.016,13093.275
+European Union (27),1897,610.389,13703.665
+European Union (27),1898,637.46,14341.124
+European Union (27),1899,671.583,15012.707
+European Union (27),1900,714.627,15727.334
+European Union (27),1901,712.432,16439.768
+European Union (27),1902,699.055,17138.822
+European Union (27),1903,745.578,17884.4
+European Union (27),1904,759.726,18644.125
+European Union (27),1905,798.455,19442.58
+European Union (27),1906,815.377,20257.957
+European Union (27),1907,930.658,21188.615
+European Union (27),1908,965.448,22154.064
+European Union (27),1909,958.566,23112.631
+European Union (27),1910,976.835,24089.465
+European Union (27),1911,996.682,25086.146
+European Union (27),1912,1068.797,26154.943
+European Union (27),1913,1150.817,27305.76
+European Union (27),1914,983.96,28289.721
+European Union (27),1915,901.861,29191.582
+European Union (27),1916,948.276,30139.857
+European Union (27),1917,938.502,31078.361
+European Union (27),1918,884.643,31963.002
+European Union (27),1919,688.164,32651.168
+European Union (27),1920,862.382,33513.551
+European Union (27),1921,895.219,34408.766
+European Union (27),1922,919.533,35328.305
+European Union (27),1923,829.721,36158.023
+European Union (27),1924,1007.278,37165.301
+European Union (27),1925,1020.06,38185.359
+European Union (27),1926,986.666,39172.027
+European Union (27),1927,1109.28,40281.309
+European Union (27),1928,1125.084,41406.391
+European Union (27),1929,1235.598,42641.988
+European Union (27),1930,1123.713,43765.703
+European Union (27),1931,1012.001,44777.703
+European Union (27),1932,894.388,45672.09
+European Union (27),1933,921.992,46594.086
+European Union (27),1934,993.44,47587.523
+European Union (27),1935,1039.947,48627.469
+European Union (27),1936,1083.689,49711.16
+European Union (27),1937,1219.754,50930.914
+European Union (27),1938,1234.052,52164.965
+European Union (27),1939,1271.14,53436.105
+European Union (27),1940,1322.65,54758.758
+European Union (27),1941,1302.451,56061.207
+European Union (27),1942,1321.768,57382.977
+European Union (27),1943,1332.714,58715.688
+European Union (27),1944,1146.964,59862.656
+European Union (27),1945,492.946,60355.602
+European Union (27),1946,848.292,61203.891
+European Union (27),1947,990.785,62194.676
+European Union (27),1948,1094.792,63289.465
+European Union (27),1949,1211.008,64500.477
+European Union (27),1950,1278.792,65779.266
+European Union (27),1951,1429.476,67208.742
+European Union (27),1952,1486.021,68694.766
+European Union (27),1953,1514.718,70209.484
+European Union (27),1954,1610.295,71819.781
+European Union (27),1955,1741.879,73561.656
+European Union (27),1956,1864.246,75425.906
+European Union (27),1957,1922.617,77348.523
+European Union (27),1958,1907.974,79256.492
+European Union (27),1959,1940.057,81196.547
+European Union (27),1960,2101.591,83298.141
+European Union (27),1961,2202.986,85501.125
+European Union (27),1962,2356.022,87857.148
+European Union (27),1963,2514.724,90371.875
+European Union (27),1964,2650.056,93021.93
+European Union (27),1965,2684.617,95706.547
+European Union (27),1966,2767.426,98473.977
+European Union (27),1967,2841.21,101315.18
+European Union (27),1968,3025.005,104340.188
+European Union (27),1969,3231.487,107571.672
+European Union (27),1970,3326.781,110898.453
+European Union (27),1971,3420.662,114319.117
+European Union (27),1972,3551.075,117870.188
+European Union (27),1973,3728.639,121598.828
+European Union (27),1974,3707.323,125306.148
+European Union (27),1975,3622.512,128928.672
+European Union (27),1976,3895.553,132824.219
+European Union (27),1977,3859.159,136683.375
+European Union (27),1978,3990.934,140674.312
+European Union (27),1979,4108.732,144783.047
+European Union (27),1980,4064.981,148848.031
+European Union (27),1981,3867.217,152715.25
+European Union (27),1982,3772.605,156487.844
+European Union (27),1983,3750.721,160238.562
+European Union (27),1984,3786.28,164024.844
+European Union (27),1985,3839,167863.844
+European Union (27),1986,3833.232,171697.078
+European Union (27),1987,3866.356,175563.438
+European Union (27),1988,3840.112,179403.547
+European Union (27),1989,3878.252,183281.797
+European Union (27),1990,3868.61,187150.422
+European Union (27),1991,3802.972,190953.391
+European Union (27),1992,3675.526,194628.906
+European Union (27),1993,3606.426,198235.344
+European Union (27),1994,3587.502,201822.828
+European Union (27),1995,3633.999,205456.828
+European Union (27),1996,3719.761,209176.594
+European Union (27),1997,3654.153,212830.75
+European Union (27),1998,3644.348,216475.109
+European Union (27),1999,3589.205,220064.297
+European Union (27),2000,3600.589,223664.891
+European Union (27),2001,3657.016,227321.906
+European Union (27),2002,3657.391,230979.312
+European Union (27),2003,3741.509,234720.797
+European Union (27),2004,3750.341,238471.156
+European Union (27),2005,3733.852,242205
+European Union (27),2006,3750.423,245955.422
+European Union (27),2007,3695.812,249651.234
+European Union (27),2008,3611.905,253263.156
+European Union (27),2009,3332.42,256595.562
+European Union (27),2010,3422.049,260017.625
+European Union (27),2011,3318.177,263335.781
+European Union (27),2012,3248.908,266584.688
+European Union (27),2013,3170.172,269754.875
+European Union (27),2014,3029.897,272784.781
+European Union (27),2015,3082.744,275867.5
+European Union (27),2016,3087.217,278954.75
+European Union (27),2017,3113.046,282067.75
+European Union (27),2018,3039.406,285107.188
+European Union (27),2019,2896.926,288004.125
+European Union (27),2020,2616.057,290620.156
+European Union (27),2021,2793.792,293413.938
+European Union (27),2022,2727.096,296141.062
+European Union (27),2023,2470.122,298611.188
+European Union (27),2024,2412.038,301023.188
+European Union (27),2025,2405.117,303428.344
+India,1850,0,0
+India,1851,0,0
+India,1852,0,0
+India,1853,0,0
+India,1854,0,0
+India,1855,0,0
+India,1856,0,0
+India,1857,0,0
+India,1858,0.394,0.394
+India,1859,0.636,1.031
+India,1860,0.643,1.674
+India,1861,0.497,2.171
+India,1862,0.55,2.722
+India,1863,0.61,3.332
+India,1864,0.577,3.908
+India,1865,0.567,4.475
+India,1866,0.64,5.115
+India,1867,0,5.115
+India,1868,0,5.115
+India,1869,0,5.115
+India,1870,0,5.115
+India,1871,0,5.115
+India,1872,0,5.115
+India,1873,0,5.115
+India,1874,0,5.115
+India,1875,0,5.115
+India,1876,0,5.115
+India,1877,0,5.115
+India,1878,1.767,6.882
+India,1879,1.684,8.566
+India,1880,1.887,10.453
+India,1881,1.839,12.292
+India,1882,2.196,14.489
+India,1883,2.441,16.929
+India,1884,2.73,19.659
+India,1885,2.459,22.119
+India,1886,2.772,24.891
+India,1887,3.066,27.957
+India,1888,3.409,31.366
+India,1889,4.022,35.388
+India,1890,4.432,39.82
+India,1891,4.772,44.592
+India,1892,5.247,49.839
+India,1893,5.543,55.382
+India,1894,5.617,60.999
+India,1895,7.035,68.033
+India,1896,7.608,75.641
+India,1897,8.253,83.895
+India,1898,9.125,93.02
+India,1899,10.054,103.074
+India,1900,11.929,115.003
+India,1901,13.179,128.183
+India,1902,14.515,142.698
+India,1903,14.802,157.5
+India,1904,16.561,174.06
+India,1905,16.93,190.991
+India,1906,19.549,210.54
+India,1907,21.772,232.312
+India,1908,24.908,257.22
+India,1909,24.142,281.362
+India,1910,23.487,304.849
+India,1911,24.782,329.631
+India,1912,28.521,358.152
+India,1913,31.466,389.618
+India,1914,31.698,421.316
+India,1915,33.141,454.457
+India,1916,33.517,487.974
+India,1917,35.019,522.993
+India,1918,39.359,562.352
+India,1919,42.974,605.326
+India,1920,34.867,640.193
+India,1921,37.505,677.698
+India,1922,36.903,714.601
+India,1923,38.093,752.694
+India,1924,40.764,793.458
+India,1925,40.271,833.729
+India,1926,40.137,873.866
+India,1927,42.13,915.996
+India,1928,40.073,956.069
+India,1929,41.705,997.774
+India,1930,42.398,1040.172
+India,1931,38.85,1079.023
+India,1932,36.132,1115.155
+India,1933,35.481,1150.636
+India,1934,39.625,1190.26
+India,1935,41.4,1231.661
+India,1936,40.702,1272.362
+India,1937,45.068,1317.43
+India,1938,51.107,1368.537
+India,1939,50.203,1418.74
+India,1940,53.196,1471.936
+India,1941,53.553,1525.489
+India,1942,53.525,1579.014
+India,1943,46.646,1625.66
+India,1944,47.699,1673.359
+India,1945,52.907,1726.266
+India,1946,52.277,1778.543
+India,1947,53.329,1831.872
+India,1948,53.196,1885.068
+India,1949,56.187,1941.255
+India,1950,60.492,2001.746
+India,1951,63.34,2065.087
+India,1952,66.78,2131.867
+India,1953,68.238,2200.105
+India,1954,71.804,2271.909
+India,1955,78.199,2350.109
+India,1956,81.278,2431.387
+India,1957,91.178,2522.564
+India,1958,95.442,2618.006
+India,1959,101.165,2719.171
+India,1960,111.328,2830.499
+India,1961,120.41,2950.909
+India,1962,132.224,3083.133
+India,1963,142.087,3225.22
+India,1964,139.728,3364.948
+India,1965,154.264,3519.213
+India,1966,160.617,3679.83
+India,1967,162.133,3841.962
+India,1968,176.489,4018.451
+India,1969,180.888,4199.339
+India,1970,185.179,4384.518
+India,1971,195.973,4580.491
+India,1972,207.929,4788.419
+India,1973,214.474,5002.894
+India,1974,221.119,5224.012
+India,1975,239.229,5463.242
+India,1976,250.894,5714.136
+India,1977,265.703,5979.839
+India,1978,270.217,6250.056
+India,1979,283.382,6533.438
+India,1980,298.005,6831.443
+India,1981,323.663,7155.107
+India,1982,333.704,7488.811
+India,1983,359.155,7847.965
+India,1984,368.746,8216.711
+India,1985,404.559,8621.27
+India,1986,434.144,9055.413
+India,1987,462.136,9517.55
+India,1988,500.149,10017.698
+India,1989,548.044,10565.741
+India,1990,584.082,11149.824
+India,1991,621.429,11771.253
+India,1992,661.692,12432.945
+India,1993,683.138,13116.082
+India,1994,719.629,13835.713
+India,1995,766.627,14602.339
+India,1996,829.892,15432.231
+India,1997,864.863,16297.095
+India,1998,883.59,17180.684
+India,1999,942.445,18123.129
+India,2000,959.812,19082.939
+India,2001,969.666,20052.607
+India,2002,992.897,21045.504
+India,2003,1023.973,22069.477
+India,2004,1085.419,23154.896
+India,2005,1181.595,24336.49
+India,2006,1293.976,25630.469
+India,2007,1394.152,27024.619
+India,2008,1491.02,28515.639
+India,2009,1614.03,30129.67
+India,2010,1679.223,31808.893
+India,2011,1765.92,33574.812
+India,2012,1926.721,35501.535
+India,2013,1996.681,37498.215
+India,2014,2147.307,39645.523
+India,2015,2230.039,41875.562
+India,2016,2349.954,44225.516
+India,2017,2424.845,46650.359
+India,2018,2592.668,49243.031
+India,2019,2607.452,51850.48
+India,2020,2418.975,54269.457
+India,2021,2670.357,56939.816
+India,2022,2821.41,59761.227
+India,2023,3049.351,62810.574
+India,2024,3175.552,65986.125
+India,2025,3203.406,69189.531
+North America (excl. USA),1850,0.059,0.429
+North America (excl. USA),1851,0.07,0.498
+North America (excl. USA),1852,0.084,0.583
+North America (excl. USA),1853,0.103,0.685
+North America (excl. USA),1854,0.125,0.81
+North America (excl. USA),1855,0.15,0.96
+North America (excl. USA),1856,0.572,1.532
+North America (excl. USA),1857,0.584,2.116
+North America (excl. USA),1858,0.618,2.734
+North America (excl. USA),1859,0.641,3.374
+North America (excl. USA),1860,0.684,4.058
+North America (excl. USA),1861,0.912,4.97
+North America (excl. USA),1862,1.186,6.156
+North America (excl. USA),1863,1.096,7.252
+North America (excl. USA),1864,1.46,8.712
+North America (excl. USA),1865,1.628,10.34
+North America (excl. USA),1866,1.869,12.209
+North America (excl. USA),1867,2.243,14.452
+North America (excl. USA),1868,1.557,16.009
+North America (excl. USA),1869,1.374,17.383
+North America (excl. USA),1870,1.874,19.257
+North America (excl. USA),1871,2.404,21.661
+North America (excl. USA),1872,2.494,24.155
+North America (excl. USA),1873,2.286,26.441
+North America (excl. USA),1874,2.31,28.751
+North America (excl. USA),1875,2.567,31.318
+North America (excl. USA),1876,2.458,33.775
+North America (excl. USA),1877,2.664,36.439
+North America (excl. USA),1878,2.691,39.13
+North America (excl. USA),1879,2.968,42.098
+North America (excl. USA),1880,5.918,48.016
+North America (excl. USA),1881,6.261,54.277
+North America (excl. USA),1882,7.313,61.59
+North America (excl. USA),1883,8.116,69.707
+North America (excl. USA),1884,9.266,78.973
+North America (excl. USA),1885,8.926,87.898
+North America (excl. USA),1886,9.47,97.369
+North America (excl. USA),1887,10.977,108.346
+North America (excl. USA),1888,14.275,122.621
+North America (excl. USA),1889,12.416,135.037
+North America (excl. USA),1890,13.702,148.739
+North America (excl. USA),1891,16.036,164.775
+North America (excl. USA),1892,16.614,181.389
+North America (excl. USA),1893,17.311,198.699
+North America (excl. USA),1894,16.873,215.572
+North America (excl. USA),1895,16.123,231.695
+North America (excl. USA),1896,17.197,248.892
+North America (excl. USA),1897,17.962,266.854
+North America (excl. USA),1898,19.248,286.102
+North America (excl. USA),1899,23.466,309.569
+North America (excl. USA),1900,25.176,334.744
+North America (excl. USA),1901,29.172,363.916
+North America (excl. USA),1902,31.334,395.25
+North America (excl. USA),1903,34.71,429.96
+North America (excl. USA),1904,40.389,470.349
+North America (excl. USA),1905,43.405,513.754
+North America (excl. USA),1906,46.06,559.813
+North America (excl. USA),1907,56.447,616.261
+North America (excl. USA),1908,56.896,673.156
+North America (excl. USA),1909,55.093,728.249
+North America (excl. USA),1910,62.028,790.277
+North America (excl. USA),1911,75.07,865.347
+North America (excl. USA),1912,82.455,947.802
+North America (excl. USA),1913,97.373,1045.175
+North America (excl. USA),1914,84.565,1129.74
+North America (excl. USA),1915,81.009,1210.749
+North America (excl. USA),1916,99.525,1310.274
+North America (excl. USA),1917,117.801,1428.075
+North America (excl. USA),1918,126.99,1555.064
+North America (excl. USA),1919,122.308,1677.372
+North America (excl. USA),1920,167.217,1844.59
+North America (excl. USA),1921,175.05,2019.639
+North America (excl. USA),1922,158.669,2178.309
+North America (excl. USA),1923,170.022,2348.331
+North America (excl. USA),1924,150.496,2498.827
+North America (excl. USA),1925,137.38,2636.207
+North America (excl. USA),1926,134.634,2770.841
+North America (excl. USA),1927,129.839,2900.68
+North America (excl. USA),1928,123.487,3024.167
+North America (excl. USA),1929,126.492,3150.658
+North America (excl. USA),1930,120.535,3271.193
+North America (excl. USA),1931,97.183,3368.376
+North America (excl. USA),1932,90.897,3459.273
+North America (excl. USA),1933,92.28,3551.553
+North America (excl. USA),1934,104.971,3656.524
+North America (excl. USA),1935,106.654,3763.178
+North America (excl. USA),1936,115.386,3878.564
+North America (excl. USA),1937,127.252,4005.816
+North America (excl. USA),1938,119.586,4125.402
+North America (excl. USA),1939,128.386,4253.788
+North America (excl. USA),1940,143.946,4397.733
+North America (excl. USA),1941,153.949,4551.683
+North America (excl. USA),1942,161.964,4713.646
+North America (excl. USA),1943,168.952,4882.598
+North America (excl. USA),1944,172.629,5055.227
+North America (excl. USA),1945,165.517,5220.744
+North America (excl. USA),1946,176.149,5396.892
+North America (excl. USA),1947,186.191,5583.083
+North America (excl. USA),1948,202.906,5785.99
+North America (excl. USA),1949,188.839,5974.829
+North America (excl. USA),1950,200.05,6174.879
+North America (excl. USA),1951,218.084,6392.963
+North America (excl. USA),1952,216.028,6608.991
+North America (excl. USA),1953,217.365,6826.355
+North America (excl. USA),1954,227.06,7053.416
+North America (excl. USA),1955,237.737,7291.153
+North America (excl. USA),1956,265.353,7556.506
+North America (excl. USA),1957,268.579,7825.085
+North America (excl. USA),1958,277.563,8102.648
+North America (excl. USA),1959,284.985,8387.634
+North America (excl. USA),1960,295.374,8683.008
+North America (excl. USA),1961,299.952,8982.96
+North America (excl. USA),1962,315.121,9298.082
+North America (excl. USA),1963,315.806,9613.888
+North America (excl. USA),1964,356.983,9970.869
+North America (excl. USA),1965,372.833,10343.703
+North America (excl. USA),1966,387.596,10731.3
+North America (excl. USA),1967,423.806,11155.105
+North America (excl. USA),1968,449.845,11604.95
+North America (excl. USA),1969,466.622,12071.572
+North America (excl. USA),1970,504.775,12576.347
+North America (excl. USA),1971,530.46,13106.807
+North America (excl. USA),1972,567.935,13674.742
+North America (excl. USA),1973,593.551,14268.293
+North America (excl. USA),1974,608.251,14876.544
+North America (excl. USA),1975,629.526,15506.07
+North America (excl. USA),1976,677.901,16183.971
+North America (excl. USA),1977,695.401,16879.373
+North America (excl. USA),1978,731.59,17610.963
+North America (excl. USA),1979,780.525,18391.486
+North America (excl. USA),1980,806.876,19198.363
+North America (excl. USA),1981,803.961,20002.324
+North America (excl. USA),1982,806.594,20808.92
+North America (excl. USA),1983,767.228,21576.146
+North America (excl. USA),1984,797.316,22373.463
+North America (excl. USA),1985,811.468,23184.932
+North America (excl. USA),1986,782.359,23967.289
+North America (excl. USA),1987,816.415,24783.703
+North America (excl. USA),1988,841.81,25625.514
+North America (excl. USA),1989,878.771,26504.283
+North America (excl. USA),1990,870.543,27374.828
+North America (excl. USA),1991,873.624,28248.451
+North America (excl. USA),1992,890.239,29138.689
+North America (excl. USA),1993,896.604,30035.295
+North America (excl. USA),1994,929.492,30964.787
+North America (excl. USA),1995,928.679,31893.465
+North America (excl. USA),1996,962.171,32855.637
+North America (excl. USA),1997,1004.232,33859.867
+North America (excl. USA),1998,1030.357,34890.227
+North America (excl. USA),1999,1053.866,35944.09
+North America (excl. USA),2000,1092.984,37037.078
+North America (excl. USA),2001,1106.628,38143.703
+North America (excl. USA),2002,1119.605,39263.309
+North America (excl. USA),2003,1170.284,40433.594
+North America (excl. USA),2004,1164.335,41597.926
+North America (excl. USA),2005,1192.666,42790.594
+North America (excl. USA),2006,1210.667,44001.258
+North America (excl. USA),2007,1238.641,45239.902
+North America (excl. USA),2008,1220.71,46460.613
+North America (excl. USA),2009,1172.78,47633.391
+North America (excl. USA),2010,1190.891,48824.281
+North America (excl. USA),2011,1225.098,50049.379
+North America (excl. USA),2012,1240.06,51289.441
+North America (excl. USA),2013,1240.78,52530.223
+North America (excl. USA),2014,1229.224,53759.445
+North America (excl. USA),2015,1231.055,54990.5
+North America (excl. USA),2016,1216.959,56207.457
+North America (excl. USA),2017,1207.29,57414.75
+North America (excl. USA),2018,1224.478,58639.23
+North America (excl. USA),2019,1235.782,59875.008
+North America (excl. USA),2020,1117.255,60992.266
+North America (excl. USA),2021,1166.243,62158.508
+North America (excl. USA),2022,1185.18,63343.691
+North America (excl. USA),2023,1202.1,64545.789
+North America (excl. USA),2024,1196.648,65742.438
+North America (excl. USA),2025,1205.141,66947.578
+Oceania,1850,0.112,0.906
+Oceania,1851,0.106,1.012
+Oceania,1852,0.106,1.119
+Oceania,1853,0.152,1.271
+Oceania,1854,0.184,1.454
+Oceania,1855,0.216,1.67
+Oceania,1856,0.299,1.969
+Oceania,1857,0.331,2.3
+Oceania,1858,0.34,2.641
+Oceania,1859,0.485,3.125
+Oceania,1860,0.6,3.725
+Oceania,1861,0.561,4.286
+Oceania,1862,0.788,5.073
+Oceania,1863,0.72,5.794
+Oceania,1864,0.903,6.697
+Oceania,1865,0.974,7.671
+Oceania,1866,1.28,8.951
+Oceania,1867,1.24,10.19
+Oceania,1868,1.532,11.723
+Oceania,1869,1.465,13.187
+Oceania,1870,1.402,14.59
+Oceania,1871,1.441,16.031
+Oceania,1872,1.637,17.667
+Oceania,1873,1.931,19.598
+Oceania,1874,2.126,21.724
+Oceania,1875,2.143,23.866
+Oceania,1876,2.158,26.024
+Oceania,1877,2.372,28.397
+Oceania,1878,2.917,31.314
+Oceania,1879,3.084,34.397
+Oceania,1880,3.073,37.47
+Oceania,1881,3.642,41.112
+Oceania,1882,4.278,45.39
+Oceania,1883,5.074,50.464
+Oceania,1884,5.591,56.054
+Oceania,1885,6,62.054
+Oceania,1886,6.009,68.063
+Oceania,1887,6.261,74.325
+Oceania,1888,6.972,81.297
+Oceania,1889,7.562,88.859
+Oceania,1890,6.872,95.731
+Oceania,1891,8.376,104.107
+Oceania,1892,7.962,112.069
+Oceania,1893,7.316,119.385
+Oceania,1894,8.13,127.515
+Oceania,1895,8.374,135.889
+Oceania,1896,8.937,144.826
+Oceania,1897,9.783,154.608
+Oceania,1898,10.536,165.145
+Oceania,1899,10.873,176.018
+Oceania,1900,12.608,188.626
+Oceania,1901,14.18,202.805
+Oceania,1902,14.436,217.242
+Oceania,1903,14.394,231.635
+Oceania,1904,14.977,246.613
+Oceania,1905,15.592,262.204
+Oceania,1906,18.22,280.424
+Oceania,1907,19.572,299.997
+Oceania,1908,20.943,320.94
+Oceania,1909,18.845,339.785
+Oceania,1910,22.609,362.395
+Oceania,1911,24.136,386.531
+Oceania,1912,26.073,412.604
+Oceania,1913,27.015,439.619
+Oceania,1914,30.004,469.623
+Oceania,1915,27.201,496.824
+Oceania,1916,24.892,521.716
+Oceania,1917,25.951,547.667
+Oceania,1918,27.908,575.575
+Oceania,1919,26.315,601.89
+Oceania,1920,29.864,631.754
+Oceania,1921,27.284,659.038
+Oceania,1922,28.483,687.521
+Oceania,1923,29.783,717.304
+Oceania,1924,32.477,749.781
+Oceania,1925,34.03,783.811
+Oceania,1926,34.235,818.046
+Oceania,1927,36.184,854.23
+Oceania,1928,33.741,887.971
+Oceania,1929,31.794,919.765
+Oceania,1930,30.758,950.523
+Oceania,1931,26.772,977.295
+Oceania,1932,26.559,1003.854
+Oceania,1933,28.29,1032.144
+Oceania,1934,30.239,1062.383
+Oceania,1935,33.108,1095.491
+Oceania,1936,35.691,1131.182
+Oceania,1937,38.134,1169.316
+Oceania,1938,38.192,1207.508
+Oceania,1939,42.543,1250.052
+Oceania,1940,40.19,1290.241
+Oceania,1941,44.425,1334.666
+Oceania,1942,47.289,1381.955
+Oceania,1943,46.74,1428.695
+Oceania,1944,46.629,1475.324
+Oceania,1945,44.781,1520.104
+Oceania,1946,48.269,1568.374
+Oceania,1947,50.228,1618.602
+Oceania,1948,52.5,1671.102
+Oceania,1949,53.673,1724.775
+Oceania,1950,64.424,1789.198
+Oceania,1951,69.504,1858.702
+Oceania,1952,72.225,1930.927
+Oceania,1953,72.012,2002.939
+Oceania,1954,77.545,2080.483
+Oceania,1955,82.162,2162.646
+Oceania,1956,86.436,2249.082
+Oceania,1957,86.922,2336.004
+Oceania,1958,88.959,2424.963
+Oceania,1959,94.109,2519.072
+Oceania,1960,99.998,2619.071
+Oceania,1961,99,2718.071
+Oceania,1962,101.953,2820.024
+Oceania,1963,108.143,2928.167
+Oceania,1964,117.583,3045.75
+Oceania,1965,128.184,3173.934
+Oceania,1966,131.235,3305.169
+Oceania,1967,137.392,3442.562
+Oceania,1968,144.022,3586.583
+Oceania,1969,152.077,3738.661
+Oceania,1970,161.487,3900.148
+Oceania,1971,165.555,4065.703
+Oceania,1972,168.904,4234.607
+Oceania,1973,187.547,4422.154
+Oceania,1974,185.093,4607.246
+Oceania,1975,191.025,4798.272
+Oceania,1976,196.291,4994.562
+Oceania,1977,209.223,5203.786
+Oceania,1978,214.017,5417.803
+Oceania,1979,214.691,5632.494
+Oceania,1980,228.79,5861.283
+Oceania,1981,233.025,6094.308
+Oceania,1982,239.77,6334.079
+Oceania,1983,231.779,6565.857
+Oceania,1984,243.131,6808.989
+Oceania,1985,254.493,7063.481
+Oceania,1986,253.571,7317.052
+Oceania,1987,265.467,7582.519
+Oceania,1988,273.91,7856.43
+Oceania,1989,290.13,8146.559
+Oceania,1990,309.494,8456.054
+Oceania,1991,311.624,8767.678
+Oceania,1992,318.65,9086.328
+Oceania,1993,322.918,9409.245
+Oceania,1994,328.036,9737.281
+Oceania,1995,339.505,10076.787
+Oceania,1996,348.039,10424.825
+Oceania,1997,358.48,10783.305
+Oceania,1998,371.788,11155.093
+Oceania,1999,382.602,11537.694
+Oceania,2000,390.083,11927.777
+Oceania,2001,400.315,12328.093
+Oceania,2002,405.952,12734.044
+Oceania,2003,416.947,13150.991
+Oceania,2004,428.493,13579.484
+Oceania,2005,433.481,14012.966
+Oceania,2006,439.807,14452.772
+Oceania,2007,448.209,14900.981
+Oceania,2008,453.174,15354.155
+Oceania,2009,452.773,15806.929
+Oceania,2010,451.575,16258.504
+Oceania,2011,450.374,16708.877
+Oceania,2012,452.842,17161.721
+Oceania,2013,445.805,17607.523
+Oceania,2014,443.508,18051.033
+Oceania,2015,451.482,18502.514
+Oceania,2016,460.181,18962.695
+Oceania,2017,465.248,19427.945
+Oceania,2018,468.483,19896.426
+Oceania,2019,468.914,20365.34
+Oceania,2020,451.011,20816.354
+Oceania,2021,440.532,21256.885
+Oceania,2022,437.052,21693.936
+Oceania,2023,435.194,22129.129
+Oceania,2024,431.559,22560.689
+Oceania,2025,428.663,22989.354
+South America,1850,0.094,0.435
+South America,1851,0.11,0.546
+South America,1852,0.181,0.727
+South America,1853,0.117,0.843
+South America,1854,0.005,0.849
+South America,1855,0.151,1
+South America,1856,0.557,1.556
+South America,1857,0.881,2.437
+South America,1858,0.963,3.4
+South America,1859,0.759,4.159
+South America,1860,1.033,5.192
+South America,1861,0.95,6.142
+South America,1862,0.877,7.02
+South America,1863,0.962,7.982
+South America,1864,1.182,9.164
+South America,1865,1.383,10.547
+South America,1866,1.886,12.433
+South America,1867,2.004,14.437
+South America,1868,2.33,16.767
+South America,1869,2.088,18.855
+South America,1870,2.135,20.99
+South America,1871,2.262,23.252
+South America,1872,3.013,26.265
+South America,1873,3.309,29.573
+South America,1874,3.742,33.316
+South America,1875,3.244,36.56
+South America,1876,3.202,39.762
+South America,1877,2.987,42.749
+South America,1878,2.919,45.668
+South America,1879,3.02,48.688
+South America,1880,3.453,52.142
+South America,1881,3.751,55.893
+South America,1882,3.832,59.725
+South America,1883,4.075,63.8
+South America,1884,4.633,68.433
+South America,1885,4.83,73.262
+South America,1886,4.53,77.793
+South America,1887,5.25,83.043
+South America,1888,6.387,89.43
+South America,1889,7.538,96.968
+South America,1890,6.33,103.298
+South America,1891,6.584,109.882
+South America,1892,6.728,116.61
+South America,1893,6.726,123.336
+South America,1894,8.401,131.737
+South America,1895,8.548,140.285
+South America,1896,9.217,149.502
+South America,1897,8.562,158.064
+South America,1898,9.187,167.251
+South America,1899,9.629,176.88
+South America,1900,9.031,185.911
+South America,1901,9.766,195.677
+South America,1902,10.384,206.061
+South America,1903,10.588,216.65
+South America,1904,11.043,227.692
+South America,1905,12.876,240.568
+South America,1906,15.677,256.245
+South America,1907,17.866,274.111
+South America,1908,18.9,293.011
+South America,1909,18.676,311.687
+South America,1910,20.942,332.629
+South America,1911,24.276,356.905
+South America,1912,25.077,381.982
+South America,1913,26.469,408.451
+South America,1914,22.001,430.453
+South America,1915,16.536,446.988
+South America,1916,15.365,462.353
+South America,1917,13.862,476.215
+South America,1918,11.941,488.156
+South America,1919,14.34,502.496
+South America,1920,17.305,519.801
+South America,1921,17.559,537.36
+South America,1922,19.948,557.309
+South America,1923,22.628,579.936
+South America,1924,27.941,607.878
+South America,1925,28.451,636.329
+South America,1926,30.157,666.486
+South America,1927,33.64,700.126
+South America,1928,35.667,735.793
+South America,1929,39.309,775.102
+South America,1930,34.622,809.724
+South America,1931,30.991,840.715
+South America,1932,33.105,873.82
+South America,1933,36.797,910.617
+South America,1934,41.359,951.976
+South America,1935,45.351,997.326
+South America,1936,44.953,1042.279
+South America,1937,55.807,1098.085
+South America,1938,53.479,1151.565
+South America,1939,52.087,1203.652
+South America,1940,56.21,1259.862
+South America,1941,56.471,1316.333
+South America,1942,50.775,1367.108
+South America,1943,49.873,1416.982
+South America,1944,54.922,1471.904
+South America,1945,59.326,1531.23
+South America,1946,66.907,1598.137
+South America,1947,73.9,1672.037
+South America,1948,83.787,1755.824
+South America,1949,80.755,1836.579
+South America,1950,114.694,1951.273
+South America,1951,131.83,2083.104
+South America,1952,141.74,2224.843
+South America,1953,141.424,2366.267
+South America,1954,150.836,2517.103
+South America,1955,169.908,2687.011
+South America,1956,184.813,2871.824
+South America,1957,195.812,3067.636
+South America,1958,185.987,3253.624
+South America,1959,203.174,3456.798
+South America,1960,204.618,3661.416
+South America,1961,209.802,3871.217
+South America,1962,226.935,4098.152
+South America,1963,230.441,4328.593
+South America,1964,239.028,4567.622
+South America,1965,249.929,4817.551
+South America,1966,254.695,5072.246
+South America,1967,270.061,5342.307
+South America,1968,291.435,5633.741
+South America,1969,315.796,5949.537
+South America,1970,329.39,6278.927
+South America,1971,337.607,6616.534
+South America,1972,352.475,6969.009
+South America,1973,381.493,7350.502
+South America,1974,402.338,7752.84
+South America,1975,398.129,8150.969
+South America,1976,414.179,8565.148
+South America,1977,430.204,8995.352
+South America,1978,458.28,9453.632
+South America,1979,492.294,9945.926
+South America,1980,504.487,10450.413
+South America,1981,487.469,10937.882
+South America,1982,489.715,11427.598
+South America,1983,485.556,11913.152
+South America,1984,494.779,12407.932
+South America,1985,508.017,12915.948
+South America,1986,535.715,13451.664
+South America,1987,564.429,14016.093
+South America,1988,588.129,14604.223
+South America,1989,585.474,15189.696
+South America,1990,601.866,15791.562
+South America,1991,610.543,16402.105
+South America,1992,617.018,17019.123
+South America,1993,649.132,17668.256
+South America,1994,657.79,18326.045
+South America,1995,694.388,19020.434
+South America,1996,725.853,19746.285
+South America,1997,778.804,20525.09
+South America,1998,800.939,21326.029
+South America,1999,818.019,22144.047
+South America,2000,817.189,22961.236
+South America,2001,793.161,23754.398
+South America,2002,821.503,24575.9
+South America,2003,823.063,25398.963
+South America,2004,859.347,26258.309
+South America,2005,883.777,27142.086
+South America,2006,910.924,28053.01
+South America,2007,944.6,28997.609
+South America,2008,989.547,29987.156
+South America,2009,962.27,30949.428
+South America,2010,1073.731,32023.156
+South America,2011,1092.37,33115.527
+South America,2012,1149.196,34264.723
+South America,2013,1220.772,35485.496
+South America,2014,1239.384,36724.879
+South America,2015,1202.488,37927.367
+South America,2016,1154.637,39082.004
+South America,2017,1126.047,40208.051
+South America,2018,1086.993,41295.043
+South America,2019,1114.402,42409.449
+South America,2020,993.674,43403.121
+South America,2021,1114.76,44517.879
+South America,2022,1108.491,45626.371
+South America,2023,1118.079,46744.449
+South America,2024,1116.206,47860.656
+South America,2025,1111.354,48972.008
+United States,1850,19.86,190.504
+United States,1851,24.707,215.21
+United States,1852,26.871,242.081
+United States,1853,30.247,272.329
+United States,1854,33.25,305.578
+United States,1855,38.256,343.834
+United States,1856,40.136,383.971
+United States,1857,41.159,425.13
+United States,1858,41.757,466.887
+United States,1859,45.432,512.319
+United States,1860,47.554,559.873
+United States,1861,45.799,605.672
+United States,1862,47.573,653.245
+United States,1863,54.937,708.182
+United States,1864,58.789,766.971
+United States,1865,58.958,825.929
+United States,1866,59.374,885.303
+United States,1867,73.015,958.318
+United States,1868,82.508,1040.826
+United States,1869,93.86,1134.686
+United States,1870,98.793,1233.479
+United States,1871,103.201,1336.68
+United States,1872,126.492,1463.172
+United States,1873,139.698,1602.87
+United States,1874,134.491,1737.36
+United States,1875,135.943,1873.304
+United States,1876,133.015,2006.319
+United States,1877,147.361,2153.68
+United States,1878,144.076,2297.756
+United States,1879,175.634,2473.39
+United States,1880,198.856,2672.246
+United States,1881,210.401,2882.647
+United States,1882,235.664,3118.311
+United States,1883,254.231,3372.541
+United States,1884,267.922,3640.463
+United States,1885,272.507,3912.97
+United States,1886,287.837,4200.807
+United States,1887,307.937,4508.743
+United States,1888,374.415,4883.159
+United States,1889,336.11,5219.268
+United States,1890,402.393,5621.661
+United States,1891,428.107,6049.769
+United States,1892,451.177,6500.945
+United States,1893,454.759,6955.705
+United States,1894,425.745,7381.45
+United States,1895,480.673,7862.123
+United States,1896,481.673,8343.796
+United States,1897,501.2,8844.995
+United States,1898,546.327,9391.322
+United States,1899,626.823,10018.146
+United States,1900,664.132,10682.276
+United States,1901,723.192,11405.469
+United States,1902,766.652,12172.121
+United States,1903,896.953,13069.073
+United States,1904,884.803,13953.877
+United States,1905,989.991,14943.868
+United States,1906,1039.964,15983.832
+United States,1907,1208.486,17192.318
+United States,1908,1057.522,18249.84
+United States,1909,1171.651,19421.49
+United States,1910,1278.53,20700.021
+United States,1911,1265.776,21965.795
+United States,1912,1351.018,23316.814
+United States,1913,1450.855,24767.67
+United States,1914,1325.944,26093.613
+United States,1915,1375.452,27469.066
+United States,1916,1527.24,28996.305
+United States,1917,1679.331,30675.637
+United States,1918,1754.117,32429.754
+United States,1919,1486.433,33916.188
+United States,1920,1747.167,35663.355
+United States,1921,1432.479,37095.832
+United States,1922,1446.013,38541.844
+United States,1923,1909.034,40450.879
+United States,1924,1711.687,42162.566
+United States,1925,1758.185,43920.754
+United States,1926,1906.048,45826.801
+United States,1927,1862.839,47689.641
+United States,1928,1830.965,49520.602
+United States,1929,1963.506,51484.109
+United States,1930,1744.916,53229.027
+United States,1931,1484.959,54713.988
+United States,1932,1257.814,55971.801
+United States,1933,1348.877,57320.676
+United States,1934,1436.239,58756.914
+United States,1935,1492.321,60249.234
+United States,1936,1713.412,61962.648
+United States,1937,1792.61,63755.258
+United States,1938,1515.75,65271.008
+United States,1939,1670.92,66941.93
+United States,1940,1874.985,68816.914
+United States,1941,2043.585,70860.5
+United States,1942,2198.265,73058.766
+United States,1943,2272.059,75330.82
+United States,1944,2444.904,77775.727
+United States,1945,2359.552,80135.273
+United States,1946,2257.494,82392.766
+United States,1947,2485.854,84878.625
+United States,1948,2582.559,87461.18
+United States,1949,2164.862,89626.047
+United States,1950,2547.663,92173.711
+United States,1951,2631.089,94804.797
+United States,1952,2558.284,97363.086
+United States,1953,2619.127,99982.211
+United States,1954,2496.475,102478.688
+United States,1955,2737.833,105216.516
+United States,1956,2871.566,108088.086
+United States,1957,2845.746,110933.828
+United States,1958,2756.799,113690.625
+United States,1959,2847.4,116538.023
+United States,1960,2924.748,119462.773
+United States,1961,2923.652,122386.422
+United States,1962,3036.155,125422.586
+United States,1963,3203.571,128626.156
+United States,1964,3348.066,131974.219
+United States,1965,3472.244,135446.469
+United States,1966,3654.345,139100.812
+United States,1967,3774.113,142874.922
+United States,1968,3912.858,146787.781
+United States,1969,4106.553,150894.328
+United States,1970,4214.059,155108.391
+United States,1971,4237.119,159345.516
+United States,1972,4435.282,163780.781
+United States,1973,4629.348,168410.141
+United States,1974,4464.977,172875.125
+United States,1975,4275.557,177150.672
+United States,1976,4571.914,181722.594
+United States,1977,4699.187,186421.766
+United States,1978,4851.132,191272.906
+United States,1979,4864.934,196137.844
+United States,1980,4680.523,200818.359
+United States,1981,4507.29,205325.641
+United States,1982,4277.275,209602.938
+United States,1983,4311.58,213914.516
+United States,1984,4454.083,218368.594
+United States,1985,4469.95,222838.531
+United States,1986,4468.67,227307.203
+United States,1987,4673.097,231980.312
+United States,1988,4872.574,236852.891
+United States,1989,4960.26,241813.141
+United States,1990,5129.972,246943.125
+United States,1991,5074.085,252017.203
+United States,1992,5181.701,257198.906
+United States,1993,5282.018,262480.906
+United States,1994,5366.491,267847.406
+United States,1995,5431.004,273278.406
+United States,1996,5602.594,278881
+United States,1997,5675.566,284556.594
+United States,1998,5741.104,290297.688
+United States,1999,5803.999,296101.688
+United States,2000,6019.104,302120.781
+United States,2001,5901.095,308021.875
+United States,2002,5943.366,313965.25
+United States,2003,6002.166,319967.406
+United States,2004,6109.582,326077
+United States,2005,6125.21,332202.219
+United States,2006,6045.407,338247.625
+United States,2007,6117.17,344364.781
+United States,2008,5917.08,350281.844
+United States,2009,5484.916,355766.75
+United States,2010,5664.485,361431.281
+United States,2011,5533.933,366965.188
+United States,2012,5327.134,372292.312
+United States,2013,5466.695,377759.031
+United States,2014,5530.072,383289.094
+United States,2015,5366.323,388655.406
+United States,2016,5248.498,393903.938
+United States,2017,5193.973,399097.875
+United States,2018,5358.224,404456.125
+United States,2019,5237.876,409693.969
+United States,2020,4693.881,414387.875
+United States,2021,5018.117,419406
+United States,2022,5065.986,424472
+United States,2023,4924.078,429396.062
+United States,2024,4911.72,434307.75
+United States,2025,5035.562,439343.344
