@@ -1,0 +1,50 @@
+---
+title: "Breathless"
+subtitle: "Una tela soffocata da due secoli di CO₂"
+author: "Thomas Sedran"
+output:
+  ioslides_presentation:
+    widescreen: true
+---
+
+## L'idea
+
+- Una tela **inanimata** che prende vita grazie al suono: **respira** e ha un **cuore** che batte
+- Mentre la CO₂ si accumula, la tela viene lentamente **soffocata**
+- Il respiro si fa corto, affannato, confuso; il battito sempre più serrato, fino a scuotere la tela
+- I dati alla base dell'opera: la **CO₂ emessa ogni anno** e la **CO₂ accumulata**
+
+## Cosa si sente
+
+- **Respiro**: guidato dalle emissioni annuali
+- **Battito**: guidato dalla CO₂ cumulata, che non scende mai
+
+## Cosa si vede
+
+- La tela parte vuota
+- **Velature d'inchiostro**: una ogni 1.000 milioni di tonnellate emesse da un'area, più scura dove si emette di più
+- **Correnti**: simulano i venti reali del pianeta, i venti occidentali alle nostre latitudini e gli alisei vicino all'equatore
+- **Ombre dei continenti** che emergono dall'inchiostro
+- **Velo scuro** che cresce con la CO₂ cumulata
+
+## Come l'ho realizzata
+
+- **p5.js**: libreria di JavaScript per la programmazione creativa, trasforma il codice in disegni e suono
+- **Visivo**: ispirato a **Tyler Hobbs**
+    - acquerello: poligoni deformati a caso e sovrapposti in decine di strati trasparenti
+    - flow field: linee che seguono un campo di vento generato con il Perlin noise
+- **Suono**: due campioni reali
+    - un battito cardiaco, accelerato, filtrato e reso più forte nel tempo
+    - una nota di violoncello, resa in loop e "storpiata"
+
+## Breathless {.flexbox .vcenter}
+
+<video src="breathless.mp4" controls width="880"></video>
+
+## Due domande
+
+- **La data art rivela pattern che la visualizzazione convenzionale non mostra?**
+    - Sì, ma non scopre pattern nuovi, li comunica in modo diverso, facendo leva sull'aspetto sensibile ed emotivo
+- **La comprensione emotiva è una forma legittima di comprensione dei dati?**
+    - Sì, i numeri dicono cosa è successo, l'emozione fa capire cosa significa
+    - *"Il cuore ha le sue ragioni, che la ragione non conosce"* (Blaise Pascal)

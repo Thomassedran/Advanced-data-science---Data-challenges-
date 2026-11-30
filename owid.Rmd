@@ -1,0 +1,193 @@
+---
+title: "The carbon footprint of nations"
+output:
+  html_document:
+    theme: spacelab
+    highlight: pygments
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(cache = TRUE, message = FALSE)
+```
+
+The Our World in Data CO₂ and Greenhouse Gas Emissions dataset contains historical emissions data for countries and regions worldwide, extending back more than two centuries for some locations.
+
+Each row represents a country or region in a particular year. The dataset includes several indicators:
+
+| Variable                         | Description                                         |
+| -------------------------------- | --------------------------------------------------- |
+| `country`                        | Country or region                                   |
+| `year`                           | Year of observation                                 |
+| `co2`                            | Annual CO₂ emissions, million tonnes                |
+| `co2_per_capita`                 | Annual CO₂ emissions per person, tonnes             |
+| `cumulative_co2`                 | Historical cumulative CO₂ emissions, million tonnes |
+| `population`                     | Population                                          |
+| `coal_co2`, `oil_co2`, `gas_co2` | Annual CO₂ emissions from different fuels           |
+
+Dataset: [Our World in Data – CO₂ Data](https://github.com/owid/co2-data)
+
+# Challenges
+
+The objective is to combine statistical reasoning and computational creativity to tell a meaningful story about the human contribution to climate change.
+
+1. Analyse and visualize the dataset using the standard data science pipeline and the `tidyverse` libraries.
+
+2. Design an original artwork that communicates a meaningful aspect of global CO₂ emissions. You can use any programming language (not necessarily R) and involve one or more senses (not necessarily only sight). 
+
+| Sense   | Possible data mappings         | What it adds                |
+| ------- | ------------------------------ | --------------------------- |
+| Sight   | position, color, shape, motion | comparison, pattern         |
+| Hearing | pitch, rhythm, volume, timbre  | temporality, immersion      |
+| Touch   | vibration, resistance, texture | physical consequence        |
+| Smell   | scent type, intensity          | memory, atmosphere, emotion |
+| Taste   | sweetness, bitterness, acidity | incorporation, intimacy     |
+
+
+Finnally, think about the following questions:
+
+1. Can data art reveal patterns that conventional visualization cannot?
+2. Is emotional understanding a legitimate form of understanding data?
+
+
+## Delivery
+
+1. Prepare a brief presentation, no more than 10 mins long, in which you talk about your statistical analysis and your artistic work
+2. Put the presentation on your GitHub repo and send the folder link to the teacher before the deadline
+3. You will present your work (using my laptop) during a dedicated class
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(tidyverse)
+co2 <- read_csv("data/owid-co2-data.csv")
+
+```
+
+Dopo avere importato il dataset, seleziono le variabili che mi serviranno nel progetto: le emissioni annuali (co2), che guideranno il respiro e la comparsa di macchie e linee, e quelle cumulate (cumulative_co2), che guideranno il battito e l'oscuramento della tela.
+
+```{r, eval=TRUE, echo=TRUE}
+
+co2 <- co2 |>
+  select(country, year, iso_code, population, co2, cumulative_co2)
+
+```
+
+Vado a scindere i tre livelli che mi servono: i singoli Paesi, il mondo per il suono, i continenti per l'analisi storica. 
+Inoltre, parto dal 1850 perché prima i dati riguardano pochissimi Paesi e valgono appena lo 0,24% delle emissioni storiche, quindi, non sono informazioni troppo significative.
+
+```{r, eval=TRUE, echo=TRUE}
+
+countries <- co2 |> filter(!is.na(iso_code), year >= 1850)
+world <- co2 |> filter(country == "World", year >= 1850)
+continents <- co2 |>
+  filter(country %in% c("Europe", "North America", "Asia", "Africa", "South America", "Oceania"), year >= 1850)
+
+```
+
+Successivamente vado ad osservare l'andamento delle emissioni globali anno per anno, si può vedere dal grafico la crescita lenta fino al 1950, poi un'accelerazione molto forte, con brevissimi cali in corrispondenza di eventi "eccezionali", come la pandemia nel 2020. 
+
+```{r, eval=TRUE, echo=TRUE}
+
+ggplot(world, aes(x = year, y = co2)) +
+  geom_line() +
+  labs(title = "Emissioni globali annuali di CO2", x = "Anno", y = "Milioni di tonnellate")
+
+```
+
+Calcolo per ogni anno la quota della CO₂ totale già emessa. La metà di tutta la CO₂ della storia viene superata nel 1996 e il 58,5% è stato emesso dal 1990 a oggi, dato molto significativo che voglio far diventare il messaggio centrale dell'opera.
+
+```{r, eval=TRUE, echo=TRUE}
+
+world <- world |> mutate(share = cumulative_co2 / max(cumulative_co2))
+world |> filter(share >= 0.5) |> summarise(half_year = min(year))
+world |> filter(year == 1989) |> mutate(since_1990 = 1 - share) |> select(year, share, since_1990)
+ggplot(world, aes(x = year, y = share)) +
+  geom_line() +
+  labs(title = "Quota della CO2 storica emessa fino a ogni anno", x = "Anno", y = "Quota cumulata")
+
+```
+
+Confronto poi le emissioni annuali dei continenti, per vedere chi ha inquinato maggiormente nel corso degli anni.
+Nell'Ottocento domina l'Europa, culla della rivoluzione industriale (il continente include anche la Russia). Nel corso del Novecento il Nord America la raggiunge e i due continenti si alternano il primo posto. Dagli anni '90 l'Asia, trainata da Cina e India, cresce in modo molto rapido e oggi da sola emette più di tutti gli altri insieme. Africa, Sud America e Oceania restano sempre molto in basso.
+
+```{r, eval=TRUE, echo=TRUE}
+
+ggplot(continents, aes(x = year, y = co2, color = country)) +
+  geom_line() +
+  labs(title = "Emissioni annuali per continente", x = "Anno", y = "Milioni di tonnellate", color = "Continente")
+
+```
+
+Analizzate le emissioni globali annuali, per ogni continente, nell'ultimo anno disponibile (2025), confronto due quote: la parte di CO₂ storica emessa (sul totale dei continenti) e la porzione di popolazione mondiale. Nel grafico ogni punto è un continente: più è in alto, più ha inquinato; più è a destra, più persone ci vivono. Europa e Nord America insieme hanno emesso circa il 58% di tutta la CO₂ storica pur ospitando solo il 16% degli abitanti del pianeta. L'Africa, con quasi il 19% della popolazione, ne ha emesso appena il 3%. La responsabilità del riscaldamento globale è, quindi, distribuita in modo molto diseguale.
+
+```{r, eval=TRUE, echo=TRUE}
+
+last <- continents |>
+  filter(year == max(year)) |>
+  mutate(cumulative_share = cumulative_co2 / sum(cumulative_co2), population_share = population / sum(population)) |>
+  select(country, cumulative_share, population_share)
+last
+ggplot(last, aes(x = population_share, y = cumulative_share, color = country)) +
+  geom_point(size = 4) +
+  labs(title = "CO2 storica e popolazione per continente", x = "Quota di popolazione", y = "Quota di CO2 storica", color = "Continente")
+
+```
+
+Ora inizio a mettere le basi per la realizzazione pratica dell'opera vera e propria, per farlo vado a dividere il pianeta in dieci macro aree: Stati Uniti, il resto del Nord America senza gli USA, Sud America, Unione Europea, il resto d'Europa includendo Russia e Regno Unito, Africa, Cina, India, il resto dell'Asia e l'Oceania. Per ogni area poi tengo le emissioni annuali e cumulate dal 1850.
+
+```{r, eval=TRUE, echo=TRUE}
+
+aree <- co2 |>
+  filter(country %in% c("United States", "North America (excl. USA)", "South America", "European Union (27)", "Europe (excl. EU-27)", "Africa", "China", "India", "Asia (excl. China and India)", "Oceania"), year >= 1850) |>
+  select(country, year, co2, cumulative_co2)
+
+```
+
+Elimino i valori mancanti, Africa e Cina non hanno dati nei primi decenni, infatti, nell'opera vi sarà assenza di macchie in corrispondenza geografica di questi territori.
+
+```{r, eval=TRUE, echo=TRUE}
+
+aree |> filter(is.na(co2)) |> count(country)
+aree <- aree |> filter(!is.na(co2))
+
+```
+
+Faccio una piccola verifica per sicurezza: controllo che le emissioni totali dei singoli paesi siano le stesse delle emissioni totali delle dieci macro aree che ho individuato. 
+
+```{r, eval=TRUE, echo=TRUE}
+
+aree |> filter(year == 2025) |> summarise(co2 = sum(co2), cumulative_co2 = sum(cumulative_co2))
+countries |> filter(year == 2025) |> summarise(co2 = sum(co2, na.rm = TRUE), cumulative_co2 = sum(cumulative_co2, na.rm = TRUE))
+
+```
+
+Utilizzo un grafico esplorativo per rappresentare graficamente le emissioni delle dieci macro aree, inoltre, questo sarà proprio il fulcro della parte "visiva" dell'opera
+
+```{r, eval=TRUE, echo=TRUE}
+
+ggplot(aree, aes(x = year, y = co2, color = country)) +
+  geom_line() +
+  labs(title = "Emissioni annuali per macro-area", x = "Anno", y = "Milioni di tonnellate", color = "Area")
+
+```
+
+Vado a selezionare due informazioni globali, anno per anno: le emissioni annuali (co2), che guideranno il ritmo del respiro e quelle cumulate (cumulative_co2), che guideranno il battito del cuore e l'oscuramento della tela. Queste informazioni, invece, mi serviranno per la parte "sonora" dell'opera.
+
+```{r, eval=TRUE, echo=TRUE}
+
+mondo <- world |> select(year, co2, cumulative_co2)
+
+```
+
+Per concludere creo le due tabelle in formato CSV per il programma p5.js. aree.csv  guiderà la parte visiva, mondo.csv  guiderà la parte sonora.
+
+```{r, eval=TRUE, echo=TRUE}
+
+write_csv(aree, "data/aree.csv")
+write_csv(mondo, "data/mondo.csv")
+
+```
+
+
+
+
+
