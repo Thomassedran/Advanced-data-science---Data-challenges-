@@ -1,0 +1,190 @@
+---
+title: "Dolphin social network"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(cache = FALSE, message = FALSE, warning = FALSE)
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(igraph)
+library(readr)
+library(dplyr)
+
+edges = read_csv("dolphin_edges.csv")
+nodes = read_csv("dolphin_nodes.csv")
+
+nodes$id = 1:nrow(nodes)
+nodes = select(nodes, id, everything())
+
+g = graph_from_data_frame(edges, directed = FALSE, vertices = nodes)
+
+```
+
+## Are tied dolphins friends or lovers?
+
+```{r,eval=TRUE, echo=TRUE}
+
+sex1 = nodes$sex[edges$x]
+sex2 = nodes$sex[edges$y]
+
+tab = table(sex1, sex2)
+tab
+
+tab["F", "M"] + tab["M", "F"]
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+samesex = tab["F", "F"] + tab["M", "M"]
+diffsex = tab["F", "M"] + tab["M", "F"]
+
+round(c(samesex = samesex, diffsex = diffsex) / (samesex + diffsex), 3)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+set.seed(1)
+coords = layout_with_fr(g)
+
+cols = rep("grey", vcount(g))
+cols[V(g)$sex == "F"] = "hotpink"
+cols[V(g)$sex == "M"] = "steelblue"
+
+plot(g, layout = coords, vertex.size = 8, vertex.color = cols,
+     vertex.label = NA, edge.color = "grey70", edge.width = 1.5,
+     main = "rosa = femmine, blu = maschi, grigio = sconosciuto")
+
+```
+
+
+Per capire se il legame tra i delfini sia di amicizia o amore, ho guardato il sesso dei due delfini di ciascun arco. Ho considerato legami di amicizia quelli tra delfini dello stesso sesso e legami di coppia quelli tra un maschio e una femmina. Dei 159 archi della rete, ho escluso gli 11 che coinvolgono delfini di sesso sconosciuto, quindi, l'analisi si basa su 148 archi. Di questi, 104 collegano delfini dello stesso sesso (46 tra femmine e 58 tra maschi) e 44 collegano un maschio e una femmina. In percentuale, il 70,3% degli archi unisce delfini dello stesso sesso e il 29,7% delfini di sesso opposto. 
+Il grafo della rete, con i nodi colorati per sesso (rosa le femmine, blu i maschi, grigio i delfini di sesso sconosciuto), conferma il risultato, le femmine si concentrano soprattutto in una zona della rete e i maschi in un'altra.
+I delfini che stanno insieme sono, dunque, nella maggior parte dei casi dello stesso sesso.
+
+## Compute degree, closeness, betweenness and PageRank on the network. Are female dolphins performing better than male ones on these metrics?
+
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(tibble)
+
+centrality = tibble(name = nodes$name,
+                    sex = nodes$sex,
+                    degree = degree(g),
+                    closeness = closeness(g),
+                    betweenness = betweenness(g),
+                    pagerank = page_rank(g)$vector)
+
+centrality
+
+```
+
+
+```{r, eval=TRUE, echo=TRUE}
+
+centrality |>
+  filter(sex != "U") |>
+  group_by(sex) |>
+  summarise(n = n(),
+            degree = mean(degree),
+            closeness = mean(closeness),
+            betweenness = mean(betweenness),
+            pagerank = mean(pagerank))
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+centrality |>
+  filter(sex != "U") |>
+  group_by(sex) |>
+  summarise(n = n(),
+            degree = median(degree),
+            closeness = median(closeness),
+            betweenness = median(betweenness),
+            pagerank = median(pagerank))
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+x = filter(centrality, sex != "U")
+
+boxplot(degree ~ sex, data = x, main = "degree", col = c("hotpink", "steelblue"))
+
+boxplot(closeness ~ sex, data = x, main = "closeness", col = c("hotpink", "steelblue"))
+
+boxplot(betweenness ~ sex, data = x, main = "betweenness", col = c("hotpink", "steelblue"))
+
+boxplot(pagerank ~ sex, data = x, main = "pagerank", col = c("hotpink", "steelblue"))
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+plot(g, layout = coords, vertex.color = cols, vertex.label = NA,
+     vertex.size = 4 + 16 * centrality$degree / max(centrality$degree),
+     edge.color = "grey80", main = "degree")
+
+plot(g, layout = coords, vertex.color = cols, vertex.label = NA,
+     vertex.size = 4 + 16 * centrality$closeness / max(centrality$closeness),
+     edge.color = "grey80", main = "closeness")
+
+plot(g, layout = coords, vertex.color = cols, vertex.label = NA,
+     vertex.size = 4 + 16 * centrality$betweenness / max(centrality$betweenness),
+     edge.color = "grey80", main = "betweenness")
+
+plot(g, layout = coords, vertex.color = cols, vertex.label = NA,
+     vertex.size = 4 + 16 * centrality$pagerank / max(centrality$pagerank),
+     edge.color = "grey80", main = "pagerank")
+
+```
+
+Per capire se le femmine abbiano più centralità dei maschi, ho calcolato per ogni delfino quattro misure: degree, closeness, betweenness e PageRank. Poi ho confrontato i due sessi dentro ciascuna misura, escludendo i quattro delfini di sesso sconosciuto, quindi su 25 femmine e 33 maschi. In seguito ho calcolato prima la media e poi la mediana: con la media le femmine superano i maschi su tutte e quattro le misure: degree 5,6 contro 5, closeness 0,0053 contro 0,0049, betweenness 86 contro 67 e PageRank 0,017 contro 0,016; mentre con la mediana il risultato è simile: degree 6 contro 5, closeness 0,0054 contro 0,0051, betweenness 42,5 contro 38,2 e PageRank 0,0165 contro 0,016. I quattro grafi, in cui la dimensione dei nodi è proporzionale a ciascuna misura e il colore indica il sesso (rosa le femmine, blu i maschi), mostrano che i delfini più centrali si trovano nella zona densa della rete, dove prevalgono le femmine e che il nodo con la betweenness più alta è una femmina che fa da ponte tra i due gruppi. I boxplot confermano che la mediana delle femmine è più alta su tutte e quattro le misure. Nella betweenness, inoltre, compaiono alcuni outlier, uno tra le femmine e tre tra i maschi, che spiegano perché la media sia molto più alta della mediana. Concludo che le femmine ottengono risultati leggermente migliori dei maschi su tutte le misure analizzate.
+
+## Study the correlation among the four centrality measures and visualize it with the corrplot package
+
+```{r, eval=TRUE, echo=TRUE}
+
+misure = select(centrality, degree, closeness, betweenness, pagerank)
+
+R = cor(misure)
+round(R, 3)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+plot(misure)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+plot(misure$degree, misure$pagerank, main = "degree e pagerank")
+cor(misure$degree, misure$pagerank)
+
+plot(misure$degree, misure$betweenness, main = "degree e betweenness")
+cor(misure$degree, misure$betweenness)
+
+plot(misure$closeness, misure$betweenness, main = "closeness e betweenness")
+cor(misure$closeness, misure$betweenness)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(corrplot)
+
+R = cor(misure)
+
+corrplot.mixed(R, lower = "number", upper = "ellipse")
+
+```
+
+Per studiare la correlazione tra le quattro misure di centralità (degree, closeness, betweenness e PageRank) ho prima esplorato tutte le coppie con una matrice di scatterplot, per capire quali relazioni fossero più interessanti. Ne ho scelte tre, che ho osservato meglio con uno scatterplot dedicato e con la correlazione di Pearson. La coppia degree e PageRank ha la correlazione più alta (0,98), infatti, i punti giacciono su una retta, poiché il PageRank di un delfino dipende in larga parte dal numero di vicini che ha. La coppia degree e betweenness ha, invece, la correlazione più bassa (0,59), poiché a parità di vicini la betweenness varia moltissimo, molti delfini la hanno vicina a zero e pochi la hanno molto alta. Nella coppia closeness e betweenness (0,67), la betweenness resta bassa per la maggior parte dei delfini e cresce rapidamente solo per quelli più vicini a tutti gli altri. Infine, ho riassunto tutte le correlazioni con corrplot, che mostra la matrice con i valori numerici e con delle ellissi, tanto più sottili e scure quanto più la correlazione è forte. Tutte le correlazioni sono positive, comprese tra 0,59 e 0,98, quindi, un delfino con valori alti in una misura tende ad averli alti anche nelle altre. In conclusione, si osserva che degree e PageRank misurano di fatto la stessa cosa, mentre closeness e soprattutto betweenness colgono aspetti diversi dell'importanza di un delfino nella rete.

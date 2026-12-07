@@ -1,0 +1,186 @@
+---
+title: "European natural gas"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## On the gas network, compute and compare Katz centrality and power.
+
+```{r, eval=TRUE, echo=TRUE, fig.width=20, fig.height=20}
+
+library(igraph)
+
+g = read_graph(file = "gas.xml", format = "graphml")
+coords = layout_in_circle(g)
+
+plot(g, layout = coords,
+     vertex.size = 11,
+     vertex.color = "white",
+     vertex.label = V(g)$short_name,
+     vertex.label.cex = 0.8)
+
+
+set.seed(1)
+coords = layout_with_fr(g)
+
+plot(g, layout = coords,
+     vertex.size = 11,
+     vertex.color = "white",
+     vertex.label = V(g)$short_name,
+     vertex.label.cex = 1)
+
+```
+
+```{r, eval=TRUE, echo=TRUE, fig.width=20, fig.height=20}
+
+A = as_adjacency_matrix(g, attr = "weight")
+eig = eigen(A)$values
+r = max(abs(eig))
+alpha = 0.85 / r
+(x = alpha_centrality(g, alpha = alpha, exo = 1))
+
+sort(x, decreasing = TRUE)
+
+plot(g, layout = coords,
+     vertex.size = 11,
+     vertex.color = "white",
+     vertex.label = round(x, 1),
+     vertex.label.cex = 1)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(lpSolve)
+
+make_incidence = function(g) {
+  n = vcount(g)
+  m = ecount(g)
+  E = ends(g, E(g), names = FALSE)
+  B = matrix(0, nrow = n, ncol = m)
+  for (i in 1:m) {
+    B[E[i,1], i] = 1
+    B[E[i,2], i] = 1
+  }
+  return(B)
+}
+
+regularify = function (g) {
+  n = vcount(g)
+  m = ecount(g)
+  B = make_incidence(g)
+  obj = rep(0, m + 1)
+  con = cbind(B, rep(-1, n))
+  dir = rep("=", n)
+  rhs = -degree(g)
+  sol = lp("max", obj, con, dir, rhs)
+  if (sol$status == 0) {
+    s = sol$solution
+    w = s[1:m] + 1
+    d = s[m+1]
+  }
+  if (sol$status == 0) {
+    return(list(weights = w, degree = d))
+  }
+  else {
+    return(NULL)
+  }
+}
+
+regularify(g)
+
+```
+
+```{r, eval=TRUE, echo=TRUE, fig.width=20, fig.height=20}
+
+power = function(A, t) {
+  n = dim(A)[1]
+  x0 = rep(0, n)
+  x1 = rep(1, n)
+  x2 = rep(1, n)
+  diff = 1
+  eps = 1/10^t
+  iter = 0
+  while (diff > eps) {
+    x0 = x1
+    x1 = x2
+    x2 = (1/x2) %*% A
+    diff = sum(abs(x2 - x0))
+    iter = iter + 1
+  }
+  alpha = ((1/x2) %*% A[,1]) / x2[1]
+  x2 = sqrt(alpha) %*% x2
+  return(list(vector = as.vector(x2), iter = iter))
+}
+
+A = as_adjacency_matrix(g, attr = "weight", sparse = FALSE)
+I = diag(0.005, vcount(g))
+AI = A + I
+
+p = power(AI, 6)
+p$iter
+
+pw = p$vector
+names(pw) = V(g)$name
+sort(pw, decreasing = TRUE)
+
+plot(g, layout = coords,
+     vertex.size = 11,
+     vertex.color = "white",
+     vertex.label = round(pw, 1),
+     vertex.label.cex = 1)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+plot(x, pw, main = "Katz e power", xlab = "Katz", ylab = "power")
+text(x, pw, labels = V(g)$short_name, pos = 3, cex = 0.7)
+
+cor(x, pw)
+
+```
+
+Ho calcolato la centralità di Katz e il power sulla rete dei gasdotti europei, usando i flussi di gas come pesi. Per la centralità di Katz ho preso α = 0,85/ρ, dove ρ = 31,96. In testa ci sono Germania (11,6), Paesi Bassi (8,4), Repubblica Ceca (8,0), Belgio (6,05) e Norvegia (4,96), cioè i paesi con più collegamenti e con i flussi più grandi. Per calcolare il power ho prima visto che la rete non è regolarizzabile, utilizzando regularify, perché alcuni paesi come Svezia, Irlanda e Serbia hanno un solo collegamento, ed ho, quindi, perturbato la matrice con ε = 0,005, circa il 5% del flusso minimo (0,11). I più potenti risultano essere la Turchia (28,0), la Spagna (26,9), l'Italia (22,5) e la Germania (20,8), poiché sono collegati a paesi che hanno poche alternative e di fatto poco potenti. Confrontando le due misure, infine, si evince che esprimono due aspetti differenti. La correlazione è solo 0,28 e lo scatterplot lo conferma graficamente. Troviamo tuttavia paesi come la Germania che è alta in entrambe, Turchia, Spagna e Italia, invece, hanno un power alto e un Katz basso. Da questa analisi emerge che essere collegati a paesi importanti rende centrali, ma proprio perché quei vicini hanno molte alternative, non rende potenti.
+
+## In particular, identify powerful cuontries that are not central and central countries that are not powerful.
+
+```{r, eval=TRUE, echo=TRUE}
+
+n = 10
+
+potenti = names(sort(pw, decreasing = TRUE))[1:n]
+centrali = names(sort(x, decreasing = TRUE))[1:n]
+
+setdiff(potenti, centrali)
+
+setdiff(centrali, potenti)
+
+intersect(potenti, centrali)
+
+```
+
+Per individuare i paesi potenti ma non centrali e quelli centrali ma non potenti ho confrontato semplicemente le due classifiche. Ho considerato potenti i primi 10 paesi per power e centrali i primi 10 per Katz, circa un quarto dei paesi totali e ho cercato quelli presenti in una sola delle due liste. Sono potenti ma non centrali paesi come Turchia, Spagna, Italia, Romania, Lettonia e Ungheria, mentre sono centrali ma non potenti Paesi Bassi, Repubblica Ceca, Belgio, Norvegia, Austria e Francia. Si può notare che paesi come Germania, Regno Unito, Slovacchia e Russia compaiono in entrambe le liste, poiché per Katz un paese è importante se è collegato a paesi importanti, mentre per il power è potente se è collegato a paesi poco potenti. La Turchia, per esempio, è collegata a Georgia, Iran e Grecia, che sono paesi con pochi collegamenti e, quindi, poche alternative. I Paesi Bassi, al contrario, sono collegati a Germania, Belgio, Regno Unito e Norvegia, i quali sono paesi molto collegati che hanno molte alternative, pertanto sono centrali, ma poco potenti.
+
+## Moreover, plot the network with node size proportional to power and centrality and edge width proportional to gas flow.
+
+```{r, eval=TRUE, echo=TRUE, fig.width=20, fig.height=20}
+
+w = E(g)$weight
+s = (x / max(x) + pw / max(pw)) / 2
+
+plot(g, layout = coords,
+     vertex.size = 30 * s / max(s),
+     vertex.color = "white",
+     vertex.label = V(g)$short_name,
+     vertex.label.cex = 1,
+     edge.width = 10 * w / max(w),
+     edge.color = "grey60",
+     main = "centrality e power")
+
+```
+
+Per finire ho tracciato la rete in un unico grafo, con la dimensione dei nodi proporzionale a "s", una misura che combina centralità e power, e lo spessore degli archi proporzionale al flusso di gas. Poiché Katz e power hanno scale diverse, ho diviso ciascuna misura per il proprio massimo e ne ho fatto la media, così che un paese abbia un nodo grande se è importante in almeno uno dei due sensi. Il nodo più grande è la Germania, alta su entrambe le misure, come già avevo analizzato nello scatterplot in precedenza, seguita da Turchia, Spagna e Italia, con un altro valore di Power, e da Regno Unito, Repubblica Ceca, Slovacchia e Romania. Gli archi più spessi, cioè i gasdotti con i flussi maggiori, sono quelli tra Germania, Repubblica Ceca, Slovacchia e Ucraina, che formano il cuore della rete. Poiché la proporzione è diretta, i paesi con un punteggio basso, come Svezia, Irlanda, Macedonia e Serbia, risultano piccoli puntini ai margini, e i gasdotti con poco flusso sono linee molto sottili, quasi invisibili. In conclusione, si può vedere come i nodi più grandi sono quelli che dominano la rete in uno dei due sensi (o in entrambi), mentre quelli piccoli, ai margini, hanno poca importanza e poco potere.
