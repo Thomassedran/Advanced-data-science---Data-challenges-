@@ -1,0 +1,169 @@
+---
+title: "Interdisciplinarity and autarchy in science"
+output:
+  html_document:
+    df_print: paged
+editor_options: 
+  chunk_output_type: inline
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(cache=TRUE, fig.align='center', message = FALSE, warning = FALSE)
+```
+
+You are given the flow matrix containing citations among academic papers in disciplines. Rows and colums maps to disciplines and an entry in position $i$ and $j$ of the matrix corresponds to the *absolute* flow of citations from discipline $i$ to discipline $j$. Source: [Quantifying the higher-order influence of scientific publications](https://link.springer.com/article/10.1007/s11192-020-03580-9).
+
+1.  The [discipline names](disciplines.txt) and the [discipline sizes](size.txt)
+2.  The [absolute flows](flows.txt) (one row per line)
+
+The expected flow from node $i$ to node $j$ is $$\frac{out_i \cdot in_j}{n}$$ with $in_j$ the inflow of $j$, $out_i$ the outflow of $i$, and $n$ the total flow. Indeed $in_j / n$ is the probability of flowing to $j$, and hence $out_i \cdot in_j/n$ is the expected flow coming from $i$ and directed to $j$.
+
+If $F$ is the flow matrix and $E$ is the expected flow matric, we can compare them in two ways:
+
+1.  X-test: $$\frac{F - E}{\sqrt{E}}$$
+2.  G-test: $$F * \log \frac{F}{E}$$
+
+### Read dataset
+
+```{r read}
+# discipline names
+disc = scan("disciplines.txt", what = character(0), sep="\n")
+
+# number of disciplines
+ndisc = length(disc)
+
+# size of disciplines (number of papers)
+size_disc = scan("size.txt", what = numeric(0), sep="\n")
+
+# flow matrix: entry in position (i,j) are citations from i to j
+F = matrix(scan("flows.txt", what = numeric(0), sep=","), nrow = ndisc, ncol = ndisc)
+```
+
+## Challanges
+
+1.  What are the most self-citing disciplines? And the most cited ones?
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(igraph)
+
+disc = scan("disciplines.txt", what = character(0), sep = "\n")
+ndisc = length(disc)
+size_disc = scan("size.txt", what = numeric(0), sep = "\n")
+F = matrix(scan("flows.txt", what = numeric(0), sep = ","), nrow = ndisc, ncol = ndisc)
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+outflow = rowSums(F)
+auto = diag(F)
+quota = auto / outflow
+names(quota) = disc
+names(auto) = disc
+
+sort(auto, decreasing = TRUE)[1:10]
+
+sort(quota, decreasing = TRUE)[1:10]
+
+q = sort(quota, decreasing = TRUE)[1:10]
+
+par(mar = c(5, 22, 4, 2))
+barplot(rev(q), horiz = TRUE, las = 1, cex.names = 0.7, col = "steelblue", xlim = c(0, 1),
+        main = "Discipline più autocitanti",
+        xlab = "Quota di citazioni fatte alla propria disciplina")
+
+```
+
+```{r, eval=TRUE, echo=TRUE}
+
+inflow = colSums(F)
+names(inflow) = disc
+
+sort(inflow, decreasing = TRUE)[1:10]
+
+c10 = sort(inflow, decreasing = TRUE)[1:10]
+
+par(mar = c(5, 22, 4, 2))
+barplot(rev(c10) / 1e6, horiz = TRUE, las = 1, cex.names = 0.7, col = "darkorange",
+        main = "Discipline più citate",
+        xlab = "Citazioni ricevute (milioni)")
+
+```
+
+Ho trattato la matrice dei flussi come una rete pesata e orientata, in cui le discipline sono i nodi e le citazioni sono gli archi. Per capire quali discipline si citano di più ho guardato la diagonale della matrice, cioè i cappi della rete. In valore assoluto in testa ci sono Clinical Medicine, Physics and Materials Science e Chemistry. Sono però anche le discipline più grandi, quindi questo dato da solo dice poco sull'autarchia. Ho allora diviso le autocitazioni per il grado uscente pesato della disciplina, ossia per tutte le citazioni che fa. Così le più autarchiche risultano Astronomy and Astrophysics (0,80), Earth Sciences (0,76), Mathematics (0,75) ed Economics and Business (0,74). Queste discipline citano sé stesse circa tre volte su quattro. Per trovare invece le più citate ho sommato le colonne della matrice, ottenendo il grado entrante pesato di ogni disciplina. In testa ci sono Clinical Medicine con 11,8 milioni di citazioni, Physics and Materials Science con 8,3 milioni, Basic Life Sciences con 6,9 milioni e Chemistry con 6,3 milioni. Clinical Medicine e Physics sono, quindi, sia molto citate sia molto autocitanti. Le più autarchiche in proporzione sono, invece, discipline più piccole e specialistiche.
+
+2.  Normalize the flows by comparing observed and expected flows
+
+```{r, eval=TRUE, echo=TRUE}
+
+n = sum(F)
+E = outer(outflow, inflow) / n
+X = (F - E) / sqrt(E)
+G = F * log(F / E)
+G[F == 0] = 0
+dimnames(X) = list(disc, disc)
+dimnames(G) = list(disc, disc)
+round(X[1:5, 1:5], 1)
+
+X0 = X
+diag(X0) = 0
+idx = order(X0, decreasing = TRUE)[1:10]
+x = X0[idx]
+names(x) = paste(disc[row(X0)[idx]], "->\n", disc[col(X0)[idx]])
+par(mar = c(5, 22, 4, 2))
+barplot(rev(x), horiz = TRUE, las = 1, cex.names = 0.6, col = "seagreen",
+        main = "Flussi tra discipline più forti del previsto",
+        xlab = "X-test")
+
+```
+
+Per normalizzare i flussi ho confrontato le citazioni osservate con quelle che mi aspetterei per puro caso, cioè $out_i \cdot in_j / n$. Ho poi calcolato l'X-test e il G-test per vedere quanto un legame è più forte o più debole del previsto. Sulla diagonale i valori sono altissimi, per esempio 5804 per Astronomy, mentre fuori diagonale i legami più forti uniscono discipline affini: Management and Planning con Economics and Business, e Computer Sciences con Electrical Engineering in entrambe le direzion, seguono le scienze della terra e dell'ambiente con la biologia, e Sociology con le scienze sociali.
+
+3.  Visualize the normalized flow network using one of the tests
+
+```{r, eval=TRUE, echo=TRUE, fig.width=10, fig.height=10}
+
+A = unname(X)
+diag(A) = 0
+A[A < apply(A, 1, sort, decreasing = TRUE)[2, ]] = 0
+g = graph_from_adjacency_matrix(A, "max", weighted = TRUE)
+coords = layout_in_circle(g)
+plot(g, layout = coords,
+     vertex.size = 14, vertex.color = "lightblue",
+     edge.width = 1, edge.color = "black")
+data.frame(id = 1:ndisc, disc)
+
+```
+
+Per disegnare la rete sono partito dalla matrice dell'X-test e l'ho usata come matrice di adiacenza pesata. Prima ho tolto le autocitazioni, poi per ogni disciplina ho tenuto solo i due legami più forti rispetto al previsto, altrimenti il grafo diventava un groviglio illeggibile. Ho scelto una visualizzazione circolare delle discipline, così si vede subito chi è legato a chi. Quello che si evince è che le scienze si dividono in zone di vicinato dove discipline come informatica e ingegneria elettrica si citano a vicenda, e lo stesso fanno economia e management, o sociologia e scienze sociali. Si nota, inoltre, come la medicina clinica e la biomedicina formano un blocco unico. Infine, le scienze della terra si legano a quelle ambientali e alla biologia.
+
+4.  Discover the most interdisciplinary disciplines using Rao quadratic entropy
+
+```{r, eval=TRUE, echo=TRUE}
+
+rao = function(p, D) {
+  x = diag(p) %*% D %*% diag(p)
+  return(sum(c(x)))
+}
+A = F
+euclidean = function(x) {sqrt(x %*% x)}
+d = apply(A, 2, euclidean)
+S = diag(1/d) %*% t(A) %*% A %*% diag(1/d)
+D = 1 - S
+P = diag(1/rowSums(F)) %*% F
+r = apply(P, 1, rao, D)
+names(r) = disc
+sort(r, decreasing = TRUE)[1:10]
+
+r10 = sort(r, decreasing = TRUE)[1:10]
+par(mar = c(5, 22, 4, 2))
+barplot(rev(r10), horiz = TRUE, las = 1, cex.names = 0.7, col = "purple",
+        main = "Discipline più interdisciplinari",
+        xlab = "Entropia quadratica di Rao")
+
+```
+
+Per misurare l'interdisciplinarità ho usato l'entropia quadratica di Rao, che tiene conto di due cose insieme: quanto una disciplina distribuisce le sue citazioni in modo uniforme e quanto sono diverse tra loro le discipline che cita. Per ogni disciplina ho preso la quota di citazioni che fa verso ciascuna delle altre e come distanza ho usato uno meno la similarità del coseno tra i profili di citazione, così due discipline che citano le stesse cose risultano vicine. In testa c'è General and Industrial Engineering con 0,70, seguita da Information and Communication Sciences (0,65), dalle scienze sociali e comportamentali interdisciplinari (0,65) e da Civil Engineering (0,64).
+
+Il risultato mi sembra molto sensato: in cima non trovo le scienze "pure", come invece risultava nelle analisi precedenti, bensì discipline che per loro natura stanno a cavallo tra più mondi. L'ingegneria industriale, per esempio, mette insieme matematica, statistica, economia e ingegneria meccanica. Le scienze dell'informazione e della comunicazione pescano sia dall'informatica sia dalle scienze sociali. Anche sociologia e management compaiono in classifica, perché studiano fenomeni che toccano economia, psicologia e politica. È interessante il confronto con la prima domanda: lì Astronomy e Mathematics erano le più autarchiche, giustamente qui non compaiono. Chi cita quasi solo sé stesso finisce per forza in fondo alla classifica secondo questo criterio, mentre chi apre le proprie citazioni a campi lontani sale in cima.

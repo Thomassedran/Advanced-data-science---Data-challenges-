@@ -1,0 +1,76 @@
+---
+title: "Madrid train bombing network"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+# cache results
+knitr::opts_chunk$set(cache=TRUE, echo = TRUE, eval = TRUE, message=F, warning = F, fig.align='center')
+```
+
+Jose A. Rodriguez of the University of Barcelona created a network of the individuals involved in the bombing of commuter trains in Madrid on March 11, 2004. Rodriguez used press accounts in the two major Spanish daily newspapers (El Pais and El Mundo) to reconstruct the terrorist network. The names included were of those people suspected of having participated and their relatives. Rodriguez specified 4 kinds of ties linking the individuals involved:
+
+- Trust-friendship (contact, kinship, links in the telephone center).
+- Ties to Al Qaeda and to Osama Bin Laden.
+- Co-participation in training camps or wars.
+- Co-participation in previous terrorist attacks (Sept 11, Casablanca).
+
+These four were added together providing a strength of connection index that ranges from 1 to 4.
+
+## Dataset
+
+- A [CSV](nodes.csv) with names of terrorists
+- A [CSV](ties.csv) with connections and strength of connection among terrorists
+
+## Data challenges
+
+1.  Use similarity among pairs of terrorists to detect the most similar and most dissimilar individuals
+
+```{r, eval=TRUE, echo=TRUE}
+
+library(igraph)
+nodes = read.csv("nodes.csv")
+ties = read.csv("ties.csv")
+g = graph_from_data_frame(ties, directed = FALSE, vertices = nodes)
+g = delete_vertices(g, degree(g) == 0)
+set.seed(1)
+coords = layout_with_fr(g)
+plot(g, layout = coords,
+     vertex.label = NA, vertex.size = 6, vertex.color = "blue")
+
+A = as_adjacency_matrix(g, attr = "weight", sparse = FALSE)
+euclidean = function(x) {sqrt(x %*% x)}
+d = apply(A, 2, euclidean)
+D = diag(1/d)
+S = D %*% t(A) %*% A %*% D
+dimnames(S) = list(V(g)$name, V(g)$name)
+diag(S) = NA
+
+which(S == max(S, na.rm = TRUE), arr.ind = TRUE)
+max(S, na.rm = TRUE)
+sum(S == 0, na.rm = TRUE) / 2
+
+```
+
+Ho costruito la rete dai due dataset, per prima cosa ho tolto i sei individui che non hanno nessun legame, perché per loro la similarità non si può calcolare e ho disegnato il grafo per avere un'idea della struttura di partenza. In seguito, per confrontare i terroristi a coppie ho usato la similarità del coseno, calcolata sulla matrice di adiacenza pesata, così da contare anche la forza dei legami, ne risulta, quindi, che due individui sono simili quando hanno gli stessi complici, con legami di intensità simile. La coppia più simile è formata da Anuar Asri Rifaat e Abddenabi Koujma, con similarità pari a 1. Per i più dissimili, invece, vi sono molte coppie, infatti, la similarità minima, che è 0, la raggiungono ben 1134 coppie su 2016, più della metà, cioè persone che non condividono nemmeno un complice.
+
+2.  Use clustering and dissimilarity as distance to discover the terrorist cells and highlight the cells in the terrorist network using different colors
+
+```{r, eval=TRUE, echo=TRUE, fig.width=16, fig.height=8}
+
+diag(S) = 1
+D = 1 - S
+d = as.dist(D)
+cc = hclust(d, method = "average")
+plot(cc, cex = 0.5)
+
+plot(cc$height, type = "b")
+
+clusters = cutree(cc, k = 6)
+table(clusters)
+plot(g, layout = coords,
+     vertex.label = NA, vertex.size = 10, vertex.color = clusters)
+
+```
+
+Per trovare le cellule terroristiche ho trasformato la similarità del coseno in distanza, uno meno la similarità, così due terroristi con gli stessi complici risultano vicini e due senza contatti in comune sono a distanza massima. Su questa distanza ho applicato il clustering gerarchico con il metodo average-linkage, che parte da ogni individuo da solo e unisce via via le persone e i gruppi più simili, fino a formare un unico gruppo. Creato il dendrogramma, per decidere dove tagliarlo ho guardato le altezze di fusione ed il salto più netto si trova in cima. Tagliando il dendrogramma in quel punto ottengo sei gruppi, ovvero cellule di dimensioni molto diverse. Una è nettamente più grande delle altre, con 32 membri, cioè la metà della rete. Poi ci sono tre cellule di media dimensione e due piccolissime. Nel grafo colorato la cellula grande occupa il centro della rete, dove i legami sono più fitti e corrisponde al nucleo principale dell'organizzazione. Le altre stanno ai margini e sono collegate al centro da pochi archi. Mi sembra, quindi, che la rete sia costruita attorno a un nucleo centrale molto connesso, con intorno piccoli gruppi più chiusi che comunicano con il centro attraverso intermediari. Un risultato, inoltre, coerente con quanto emerso nella prima domanda, dove più della metà delle coppie non condivideva nessun complice.
