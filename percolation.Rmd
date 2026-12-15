@@ -1,0 +1,102 @@
+---
+title: "Madrid train bombing network"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+# cache results
+knitr::opts_chunk$set(cache=TRUE, echo = TRUE, eval = TRUE, message=TRUE, warning = TRUE, fig.align='center')
+```
+
+Jose A. Rodriguez of the University of Barcelona created a network of the individuals involved in the bombing of commuter trains in Madrid on March 11, 2004. Rodriguez used press accounts in the two major Spanish daily newspapers (El Pais and El Mundo) to reconstruct the terrorist network. The names included were of those people suspected of having participated and their relatives. Rodriguez specified 4 kinds of ties linking the individuals involved:
+
+- Trust-friendship (contact, kinship, links in the telephone center).
+- Ties to Al Qaeda and to Osama Bin Laden.
+- Co-participation in training camps or wars.
+- Co-participation in previous terrorist attacks (Sept 11, Casablanca).
+
+These four were added together providing a strength of connection index that ranges from 1 to 4.
+
+## Dataset
+
+- A [CSV](names.csv) with names of terrorists
+- A [CSV](edges.csv) with connections and strength of connection among terrorists
+
+## Data challenges
+
+1.  Use k-connected components to find the cohesive groups of terrorists. Highlight the cohesive groups in the graph
+
+```{r, eval=TRUE, echo=TRUE, fig.width=10, fig.height=10}
+
+library(igraph)
+nodes = read.csv("nodes.csv")
+ties = read.csv("ties.csv")
+g = graph_from_data_frame(ties, directed = FALSE, vertices = nodes$id)
+
+vertex_connectivity(g)
+
+b = cohesive_blocks(g)
+print(b)
+plot_hierarchy(b)
+
+bn = blocks(b)
+bg = graphs_from_cohesive_blocks(b, g)
+
+c = cohesion(b)
+h = bg[[which.max(c)]]
+plot(h, vertex.size = 3, vertex.label=NA)
+
+set.seed(1)
+coords = layout_nicely(g)
+giant = bn[[which.max(c)]]
+V(g)$color  = "white"
+V(g)[giant]$color = "black"
+plot(g, layout = coords, vertex.label=NA, vertex.size=5)
+
+```
+
+Ho cercato i gruppi più coesi con i k-component, cioè i gruppi in cui ogni coppia di terroristi è collegata da almeno k cammini indipendenti, così che per separarli bisogna eliminarne almeno k. Per fare ciò ho usato cohesive_blocks per trovare i blocchi sempre più coesi uno dentro l'altro.
+Osservando i grafi si può osservare che la rete, vista nel suo insieme, è alquanto fragile, poiché alcuni individui sono del tutto isolati nella zona periferica, mentre molti altri sono legati al resto da un solo legame, quindi, basterebbe poco per staccarli. Al centro, però, c'è un piccolo gruppo di persone legate quasi tutte tra loro, così compatto che per dividerlo bisognerebbe eliminarne parecchie, si tratta proprio del nucleo operativo degli attentati ed è qui che sta la vera forza della rete, poiché si possono perdere molti membri periferici, ma finché questo gruppo resta in piedi l'organizzazione continua a funzionare.
+
+2.  Apply different node removal strategies to stress the resilience of the network
+
+```{r, eval=TRUE, echo=TRUE, fig.width=10, fig.height=10}
+
+ percolate = function(g, size, d) {
+  giant = vector()
+  c = components(g)
+  giant[1] = max(c$csize)
+  names(d) = 1:length(d)
+  d = sort(d, decreasing=TRUE)
+  vital = as.integer(names(d[1:size]))
+  for (i in 1:size) {
+    c = components(delete_vertices(g, vital[1:i]))
+    giant[i+1] = max(c$csize)
+  }
+  return(giant)
+}
+
+size = vcount(g)/2
+rand = percolate(g, size, d = sample(V(g), size))
+deg = percolate(g, size, d = degree(g))
+pr = percolate(g, size, d=page_rank(g)$vector)
+bet = percolate(g, size, d = betweenness(g))
+clo = percolate(g, size, d = closeness(g))
+
+plot(0:size, deg, type = "l", col=1,
+     xlab="Number of removed nodes",
+     ylab="Size of giant component")
+lines(0:size, pr, col=2)
+lines(0:size, bet, col=3)
+lines(0:size, clo, col=4)
+lines(0:size, rand, col=5)
+lines(0:size, rep(vcount(g)/2, size+1), lty=2)
+legend(x = "bottomleft",
+       legend = c("deg", "pr", "btw", "clo", "rand"), lty = 1, col = 1:5)
+
+```
+
+Per mettere alla prova la resilienza della rete ho usato la percolation: ho tolto i terroristi uno alla volta e dopo ogni rimozione ho misurato la grandezza della componente più grtande, confrontando una rimozione casuale, che simula dei failures, con rimozioni guidate da grado, PageRank, betweenness e closeness, che simulano degli attacchi mirati.
+Il risultato è netto ed indicativo. Se gli arresti avvengono a caso, la rete regge bene, infatti, servono più di venti rimozioni prima che la componente gigante scenda sotto la metà e anche alla fine ne resta un gruppo di sedici persone ancora collegate. 
+Se, invece, si colpiscono i terroristi più centrali, la rete cede molto in fretta: eliminando i sei o sette con più legami si spezza già a metà e alla fine ne rimangono solo piccoli frammenti. 
+Questo comportamento è attribuibile alle reti generate con il preferential attachment, robuste ai failures ma vulnerabili agli attacchi, perché poche figure molto connesse tengono insieme tutto il resto. Pertanto, una strategia efficiente risulta proprio essere quella di puntare sugli individui centrali nell'organizzazione
